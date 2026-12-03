@@ -2,7 +2,7 @@
 
 **Software que resolve problemas de operação — com regras de negócio, testes e decisões explicadas.**
 
-Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóstico técnico, testes funcionais e automação. Este portfólio reúne projetos de software que desenvolvo com apoio de IA/Codex, com código disponível para inspeção e cenários reproduzíveis.
+Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóstico técnico, testes funcionais e automação. Este portfólio reúne projetos de software com código disponível para inspeção e cenários reproduzíveis.
 
 [LinkedIn](https://www.linkedin.com/in/wilianbarbosa/) · [Oficora](https://oficora.com.br) · [Testes e evidências](docs/validation.md) · [English overview](docs/overview-en.md)
 
@@ -56,6 +56,6 @@ python demo.py
 
 Entre Folhas é um negócio fictício e não recebe pagamentos. O núcleo financeiro é uma extração demonstrativa do Barbosa Capital; não contém contas, extratos reais ou conectores bancários. Oficora é uma plataforma existente; aqui está publicada somente a camada pública selecionada da PWA, e os testes não alteram o site.
 
-Projetos autorais de Wilian Barbosa desenvolvidos com apoio de IA/Codex. O objetivo é tornar decisões, implementação e validação discutíveis em uma entrevista técnica. Não há alegação de clientes atendidos, receita, escala de produção ou domínio de stacks ausentes deste código.
+Portfólio de projetos de Wilian Barbosa. O objetivo é tornar decisões, implementação e validação discutíveis em uma entrevista técnica. Não há alegação de clientes atendidos, receita, escala de produção ou domínio de stacks ausentes deste código.
 
 Validação local em 02/12/2026: **43 testes aprovados** — 2 de reservas, 31 do núcleo financeiro e 10 de PWA. Consulte os limites da verificação em [validation.md](docs/validation.md). A execução no GitHub Actions tem seu próprio resultado, disponível na aba Actions.
