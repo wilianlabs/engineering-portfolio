@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Administração · Entre Folhas
+</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/admin.js">
+</script>
+</head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="demo-bar">Administração demonstrativa · Use somente dados fictícios · Sem envio de mensagens ou cobrança
+</div>
+<div class="admin-header">
+<header class="header wrap"><a class="brand" href="/pousada/"><span class="mark" aria-hidden="true">❧</span><span><small>Gestão da pousada</small>entre folhas</span></a>
+<nav aria-label="Administração"><a href="/pousada/">Ver site</a><button class="secondary small" id="logout" hidden>Sair</button>
+</nav>
+</header>
+</div>
+<main class="wrap" id="conteudo">
+<section id="login-panel" class="login"><span class="eyeline">Acesso restrito</span>
+<h1 class="login-heading">Entre para cuidar<br>das próximas estadias.
+</h1>
+<p>A senha de desenvolvimento aparece no terminal ao iniciar o servidor. Também é possível configurar ADMIN_PASSWORD.
+</p>
+<form id="login-form" class="stack">
+<label>Senha administrativa<input name="password" type="password" autocomplete="current-password" minlength="12" maxlength="256" required>
+</label><button>Entrar na administração</button>
+</form>
+<div class="notice" id="login-message" role="alert">
+</div>
+<p class="admin-note">Acesso válido por 4 horas. Reiniciar o servidor encerra as sessões.
+</p>
+</section>
+<section id="dashboard" hidden>
+<div class="admin-title"><span class="eyeline">Visão geral</span>
+<h1>Gestão de estadias
+</h1>
+<p>Revise solicitações, confirme manualmente e organize a disponibilidade.
+</p>
+</div>
+<div id="admin-message" class="notice" role="status" aria-live="polite">
+</div>
+<div id="stats" class="stats">
+</div>
+<section class="admin-section">
+<div class="section-toolbar">
+<h2>Solicitações de reserva
+</h2>
+<label>Filtrar por status<select id="status-filter"><option value="">Todos os status</option><option value="pendente">Pendente</option><option value="confirmada">Confirmada</option><option value="cancelada">Cancelada</option></select>
+</label>
+</div>
+<p class="admin-note">Pendentes e confirmadas ocupam o período. Cancelar libera as datas. Nenhuma ação envia confirmação ao hóspede.
+</p>
+<p class="admin-note">No celular, deslize a tabela para consultar todas as colunas.
+</p>
+<div id="reservations" class="table-scroll" tabindex="0" role="region" aria-label="Tabela de solicitações, rolável horizontalmente">
+</div>
+</section>
+<section class="admin-section">
+<h2>Bloquear disponibilidade
+</h2>
+<p class="admin-note">Selecione um quarto e um intervalo de até 30 noites. O dia final fica livre para uma nova entrada.
+</p>
+<form class="block-grid" id="block-form">
+<label>Quarto<select name="room_id" id="block-room"></select>
+</label>
+<label>Início do bloqueio<input name="check_in" type="date" required>
+</label>
+<label>Fim do bloqueio<input name="check_out" type="date" required>
+</label>
+<label>Motivo<input name="reason" maxlength="100" minlength="3" placeholder="Ex.: manutenção demonstrativa" required>
+</label><button>Bloquear período</button>
+</form>
+<div id="blocks" class="block-list">
+</div>
+</section>
+</section>
+</main>
+<footer class="footer wrap">
+<p>Entre Folhas · Gestão local demonstrativa
+</p><a href="/portfolio/caso-pousada.html">Sobre o projeto</a>
+</footer>
+</body>
+</html>

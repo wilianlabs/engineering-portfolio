@@ -1,0 +1,25 @@
+/* Shared enhancement; existing layouts and brand remain authoritative. */
+body{padding-top:env(safe-area-inset-top);padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right);padding-bottom:env(safe-area-inset-bottom)}
+.oficora-install[hidden],[data-pwa-install][hidden],[data-pwa-help][hidden]{display:none!important}
+.oficora-install{display:flex;align-items:flex-start;gap:1rem;width:min(1040px,89%);margin:1.5rem auto 2rem;padding:1.25rem;border:1px solid #d6c9ad;background:#fbf9f2;color:#142c39;border-radius:4px;font:1rem/1.55 Arial,sans-serif}
+.oficora-install img{flex:none;border-radius:4px}
+.oficora-install h2{font:normal 1.5rem/1.2 Georgia,serif;letter-spacing:0;margin:0 0 .5rem}
+.oficora-install p{margin:0 0 .75rem}
+.oficora-install button,[data-pwa-install]{font:inherit;cursor:pointer;min-height:44px;padding:.6rem .9rem;border:1px solid #142c39;background:#142c39;color:#fff;border-radius:3px}
+.oficora-install .oficora-dismiss{margin-left:auto;flex:none;background:transparent;color:#142c39}
+.oficora-install a{display:inline-block;min-height:44px;padding:.6rem .25rem;color:#142c39;text-underline-offset:.2em}
+.oficora-install :focus-visible,[data-pwa-install]:focus-visible{outline:3px solid #93682c;outline-offset:3px}
+.oficora-update{max-width:65ch;margin:1rem auto;padding:1rem;font:1rem/1.5 Arial,sans-serif}
+.oficora-offline{max-width:40rem;margin:8vh auto;padding:1.5rem;color:#142c39;font:1.1rem/1.65 Arial,sans-serif}
+.oficora-offline h1{font:normal clamp(2rem,7vw,3rem)/1.15 Georgia,serif}
+.oficora-offline a,.oficora-offline button{display:inline-block;margin:.25rem 1rem .25rem 0;min-height:44px}
+@media(max-width:640px){
+ body.oficora-public header nav a,body.oficora-public footer nav a{min-height:44px;display:inline-flex;align-items:center}
+ .oficora-install{flex-wrap:wrap;padding:1rem;gap:.75rem}
+ .oficora-install>div{flex:1;min-width:180px}
+ .oficora-install .oficora-dismiss{margin-left:0}
+ body input:not([type=checkbox]):not([type=radio]),body select,body textarea{font-size:max(16px,1em);max-width:100%}
+ video,iframe{max-width:100%}
+ video{height:auto}
+ .mediaplugin iframe{width:100%;aspect-ratio:16/9}
+}

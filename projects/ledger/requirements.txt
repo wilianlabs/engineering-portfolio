@@ -1,0 +1,5 @@
+SQLAlchemy==2.0.44
+alembic==1.17.2
+ofxparse==0.21
+pytest==9.1.1
+tzdata>=2025.2

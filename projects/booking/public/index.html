@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Pousada Entre Folhas: projeto fictício de reservas com confirmação manual, criado para portfólio.">
+<title>Pousada Entre Folhas · Um tempo para respirar
+</title>
+<link rel="stylesheet" href="/assets/style.css">
+<script type="module" src="/assets/booking.js">
+</script>
+</head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="demo-bar">Projeto de portfólio · Pousada, localização e valores fictícios. Nenhuma cobrança é realizada.
+</div>
+<header class="header wrap"><a class="brand" href="/pousada/" aria-label="Pousada Entre Folhas, início"><span class="mark" aria-hidden="true">❧</span><span><small>Pousada</small>entre folhas</span></a>
+<nav aria-label="Navegação principal"><a class="desktop-link" href="#acomodacoes">Acomodações</a><a class="desktop-link" href="#pousada">A pousada</a><a class="desktop-link" href="#localizacao">Localização</a><a class="button" href="#reservar">Planejar estadia</a>
+</nav>
+</header>
+<main id="conteudo">
+<section class="hero wrap">
+<div>
+<h1>Um tempo<br>para <em>respirar.</em>
+</h1>
+<p>Dias sem pressa, café passado na hora e o verde como companhia. Encontre seu cantinho entre as folhas.
+</p><a class="button" href="#reservar">Encontre sua acomodação <span aria-hidden="true">↗</span></a><span class="inline-note">Uma experiência fictícia. Um fluxo de reserva de verdade.</span>
+</div>
+<figure><img class="hero-art" src="/assets/paisagem.svg" alt="Ilustração de um chalé entre árvores e montanhas ao sol">
+<figcaption>Um refúgio imaginado no Vale das Folhas.
+</figcaption>
+</figure>
+</section>
+<section id="reservar" class="wrap search-panel" aria-labelledby="busca-titulo">
+<h2 class="search-title" id="busca-titulo">Quando você quer desacelerar?
+</h2>
+<form id="search" class="search-grid">
+<label>Check-in<input name="check_in" id="check-in" type="date" required>
+</label>
+<label>Check-out<input name="check_out" id="check-out" type="date" required>
+</label>
+<label>Hóspedes<select name="guests"><option value="1">1 hóspede</option><option value="2" selected>2 hóspedes</option><option value="3">3 hóspedes</option><option value="4">4 hóspedes</option></select>
+</label><button type="submit">Consultar disponibilidade</button>
+</form>
+<div id="search-message" class="notice" role="status" aria-live="polite">
+</div>
+</section>
+<section class="section wrap" id="acomodacoes">
+<div class="section-head">
+<div><span class="eyeline">Seu lugar de descanso</span>
+<h2>Pequenos refúgios.<br>Boas lembranças.
+</h2>
+</div>
+<p>Três acomodações, cada uma com seu jeito de acolher. Café da manhã incluído nos valores demonstrativos.
+</p>
+</div>
+<div id="rooms" class="room-grid" aria-live="polite">
+<p class="loading">Carregando acomodações…
+</p>
+</div>
+<noscript>
+<p>Ative o JavaScript para consultar disponibilidade e enviar uma solicitação.
+</p>
+</noscript>
+</section>
+<section class="band" id="pousada">
+<div class="section wrap comfort-grid">
+<h2>O essencial,<br>com carinho.
+</h2>
+<div><span class="number">01</span>
+<h3>Manhãs à mesa
+</h3>
+<p>Pão quentinho, frutas e café para começar o dia no seu tempo.
+</p>
+</div>
+<div><span class="number">02</span>
+<h3>Natureza por perto
+</h3>
+<p>Um jardim para caminhar, ler um livro e ouvir o silêncio.
+</p>
+</div>
+<div><span class="number">03</span>
+<h3>Conforto simples
+</h3>
+<p>Wi-Fi, estacionamento e ambientes pensados para descansar.
+</p>
+</div>
+</div>
+</section>
+<section class="section wrap location" id="localizacao">
+<div><span class="eyeline">Longe da pressa</span>
+<h2>Um lugar para<br>imaginar sua próxima pausa.
+</h2>
+<p>Estrada do Ipê, 120 · Vale das Folhas.<br><strong>Endereço e região inteiramente fictícios.</strong> Este projeto não representa um estabelecimento real e não oferece hospedagem.
+</p><a href="/portfolio/caso-pousada.html">Conheça o estudo de caso <span aria-hidden="true">↗</span></a>
+</div>
+<div class="location-art" role="img" aria-label="Representação abstrata do Vale das Folhas, lugar fictício"><span>Vale das Folhas<small>Localização ilustrativa · sem mapa real</small></span>
+</div>
+</section>
+</main>
+<footer class="footer wrap">
+<p>Entre Folhas · Projeto demonstrativo<br>Solicitações pendentes até confirmação manual. Sem pagamento.
+</p>
+<div><a href="/">Portfólio</a><a href="/pousada/admin">Administração</a>
+</div>
+</footer>
+<dialog id="booking-dialog" aria-labelledby="dialog-title"><button class="close" id="close-dialog" aria-label="Fechar formulário">×</button>
+<div id="booking-content"><span class="eyeline">Sua próxima pausa</span>
+<h2 id="dialog-title">Solicitar reserva
+</h2>
+<p id="booking-summary">
+</p>
+<form id="booking-form">
+<label>Nome<input name="name" autocomplete="name" minlength="2" maxlength="80" placeholder="Ex.: Visitante Demonstração" required>
+</label>
+<label>E-mail<input name="email" type="email" autocomplete="email" maxlength="120" placeholder="visitante@example.invalid" required>
+</label>
+<label>Telefone<input name="phone" type="tel" autocomplete="tel" minlength="8" maxlength="24" placeholder="(00) 00000-0000" required>
+</label>
+<label class="check"><input name="demo" type="checkbox" required><span>Entendo que esta é uma demonstração. Usarei dados fictícios e a solicitação ficará pendente, sem cobrança.</span>
+</label>
+<div class="notice" id="booking-error" role="alert">
+</div><button class="full" type="submit">Enviar solicitação</button>
+<p class="admin-note">Nenhum e-mail ou mensagem será enviado. Guarde o protocolo exibido na próxima etapa.
+</p>
+</form>
+</div>
+<div id="booking-success" hidden tabindex="-1">
+<div class="success-icon" aria-hidden="true">✓
+</div>
+<h2>Solicitação recebida.
+</h2>
+<p id="success-detail">
+</p>
+<div class="notice">Status: <strong>pendente</strong>. A reserva depende de confirmação manual na área administrativa. Nenhum pagamento foi realizado.
+</div><button id="done" class="full">Voltar às acomodações</button>
+</div>
+</dialog>
+</body>
+</html>

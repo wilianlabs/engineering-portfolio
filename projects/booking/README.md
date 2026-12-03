@@ -1,0 +1,51 @@
+# Entre Folhas · Reservas com consistência transacional
+
+**Uma experiência de reserva completa para uma pousada fictícia.** JavaScript, Node.js HTTP, SQLite e HTML/CSS responsivo. Sem dependências externas em runtime.
+
+![Página inicial](../../docs/images/booking.jpg)
+
+## Problema e fluxo
+
+Um quarto não pode ser vendido duas vezes para datas sobrepostas. O visitante consulta disponibilidade, escolhe datas e envia uma solicitação. Um administrador autenticado confirma, cancela ou bloqueia períodos. Reservas pendentes já ocupam o período; cancelamento o libera.
+
+```mermaid
+sequenceDiagram
+  participant V as Visitante
+  participant A as API Node.js
+  participant D as SQLite
+  V->>A: POST /api/reservations
+  A->>A: Valida datas, capacidade e contato
+  A->>D: BEGIN IMMEDIATE
+  A->>D: Verifica sobreposição
+  alt Quarto disponível
+    A->>D: Insere reserva e confirma transação
+    A-->>V: 201 + protocolo + total calculado
+  else Conflito
+    A-->>V: 409
+  end
+```
+
+## Decisões que fazem diferença
+
+| Decisão | Motivo | Onde verificar |
+|---|---|---|
+| Intervalo de hospedagem com saída exclusiva | Permite entrada de outro hóspede no dia da saída | `store.js`, `domain.js` |
+| Checagem e gravação na mesma transação | Evita a janela entre consulta e inserção | `server.js`, `store.js` |
+| Preço calculado no servidor | Não confiar em valores enviados pelo navegador | `server.js` |
+| Sessão HttpOnly e SameSite Strict | Reduz exposição da sessão a scripts e requisições cruzadas | `server.js` |
+| Arquivos públicos por lista de rotas | Banco e código do servidor não devem ser servidos | `server.js` |
+
+## Reproduzir
+
+```sh
+npm test
+npm start
+```
+
+Abra `http://localhost:3000/pousada/` e `http://localhost:3000/pousada/admin`. A senha temporária de desenvolvimento aparece **somente no terminal local** e muda ao reiniciar. Opcionalmente configure `ADMIN_PASSWORD` com 12 a 256 caracteres. O servidor escuta apenas em loopback. Use somente contatos fictícios.
+
+O teste HTTP cria seu próprio banco temporário e cobre duas requisições simultâneas (uma recebe 201, outra 409), datas adjacentes, cancelamento, bloqueios, reativação, persistência após reiniciar, autenticação e limitação de tentativas. São **2 testes de topo**, com várias asserções; não equivalem a uma medição de cobertura.
+
+## Limites
+
+Não inclui pagamento, e-mail, integração com canais de reserva, múltiplos administradores, recuperação de senha ou operação de alta disponibilidade. Sessões ficam em memória. O projeto não foi qualificado para produção pública. Os vídeos do projeto original não integram esta distribuição; veja o [portfólio público com apresentação](https://www.freelancer.com/portfolio-items/13646954-guesthouse-booking-website-and-admin).

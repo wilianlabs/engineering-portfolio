@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">Refúgio Entre Folhas</title><desc id="desc">Ilustração de uma pousada entre montanhas e árvores, com caminho de pedra e sol dourado.</desc>
+<defs><pattern id="lines" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 0v8" stroke="#fff" stroke-opacity=".08"/></pattern><symbol id="tree" viewBox="0 0 100 240"><path d="M48 240V40" stroke="#183c32" stroke-width="9"/><path d="M50 0Q-38 100 14 143Q-15 198 50 202Q122 195 86 139Q132 97 50 0" fill="#315c48"/><path d="M49 215V62m0 66L22 98m28 66 29-37" fill="none" stroke="#7b9970" stroke-width="2"/></symbol></defs>
+<path fill="#e6e3cd" d="M0 0h1000v760H0z"/><circle cx="748" cy="152" r="66" fill="#dcae67"/>
+<path d="M0 282 200 109 440 320 651 194 1000 325V760H0" fill="#a6b39a"/><path d="m0 388 310-155 256 165 217-141 217 120v383H0" fill="#728e79"/><path d="M0 468Q210 309 462 468T1000 387V760H0" fill="#486e55"/>
+<path d="M0 580Q260 455 520 509T1000 500V760H0" fill="#acb78c"/>
+<path d="M508 547Q495 618 637 637T768 760H412Q592 688 465 657T461 547" fill="#ddd1ac"/>
+<path d="M244 367h366v191H244z" fill="#e2cf9e"/><path d="m217 377 211-163 217 163z" fill="#bd7655"/><path d="m245 365 183-135 184 135" fill="none" stroke="#e1a577" stroke-width="8"/>
+<path d="M281 400h73v90h-73zm170 0h116v90H451" fill="#3d5448"/><path d="M317 400v90m134-45h116m-58-45v90" stroke="#bcaf80" stroke-width="5"/>
+<path d="M378 426h48v132h-48" fill="#59705a"/><path d="M221 507h415v13H221zM240 520h9v51h-9zm364 0h9v51h-9z" fill="#a87750"/><path d="M228 563h398v12H228" fill="#c0a87a"/>
+<path d="M418 214V184h25v43" fill="#876c50"/><path d="M0 658Q233 564 400 654T1000 599V760H0" fill="#84986b"/>
+<use href="#tree" x="31" y="236" width="176" height="428"/><use href="#tree" x="775" y="189" width="198" height="484"/><use href="#tree" x="654" y="323" width="118" height="290"/>
+<path d="M0 723Q164 638 286 733M729 760q122-145 271-83" fill="none" stroke="#2f5842" stroke-width="48"/>
+<g fill="#d3b66c"><circle cx="211" cy="637" r="5"/><circle cx="231" cy="649" r="4"/><circle cx="717" cy="654" r="5"/><circle cx="697" cy="671" r="4"/><circle cx="90" cy="721" r="5"/></g>
+<path fill="url(#lines)" d="M0 0h1000v760H0z"/>
+</svg>

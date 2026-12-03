@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Estudo de caso autoral: site de reservas para pousada fictícia com Node.js, SQLite e confirmação manual.">
+<title>Estudo de caso · Pousada Entre Folhas
+</title>
+<link rel="stylesheet" href="/assets/style.css">
+</head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="header wrap"><a class="brand" href="/"><span class="mark" aria-hidden="true">/</span><span><small>Projeto autoral</small>Estudo de caso</span></a>
+<nav aria-label="Navegação"><a class="desktop-link" href="/">Portfólio</a><a class="button" href="/pousada/">Abrir demonstração</a>
+</nav>
+</header>
+<main class="wrap" id="conteudo">
+<section class="case-intro">
+<div class="tagline">01 / Hospitalidade
+</div>
+<h1>Uma estadia começa<br>com uma boa experiência.
+</h1>
+<p>Pousada Entre Folhas: um MVP de solicitação de reservas com uma interface acolhedora e gestão administrativa objetiva.
+</p>
+<div class="tags"><span>Projeto fictício</span><span>Sem pagamento</span><span>Confirmação manual</span>
+</div>
+</section>
+<div class="case-grid">
+<aside><strong>O projeto</strong><br>Site + administração<br><br><strong>Stack</strong><br>HTML, CSS e JavaScript<br>Local: Node.js 24 · SQLite<br>Web: Cloudflare Workers · D1<br><br><strong>Entrega</strong><br>MVP funcional<br><br><strong>Contexto</strong><br>Exercício autoral de portfólio.<br>Sem cliente real.
+</aside>
+<article><img class="case-image" src="/assets/paisagem.svg" alt="Identidade ilustrada da pousada fictícia">
+<h2>O problema proposto
+</h2>
+<p>Como apresentar uma pequena pousada e receber pedidos de hospedagem sem exigir uma operação complexa? O desafio deste exercício é dar clareza ao visitante e manter a decisão final nas mãos de quem administra.
+</p>
+<h2>A solução
+</h2>
+<p>Uma experiência responsiva que reúne acomodações, datas, valores demonstrativos e um formulário curto. Cada solicitação recebe um protocolo e permanece pendente até a revisão manual.
+</p>
+<div class="steps">
+<div class="step">O visitante consulta datas e quantidade de hóspedes.
+</div>
+<div class="step">Escolhe um quarto e envia dados fictícios.
+</div>
+<div class="step">A administração revisa e altera o status.
+</div>
+</div>
+<h2>O que funciona
+</h2>
+<ul>
+<li>Busca por datas e hóspedes, com capacidade e valores calculados no servidor.
+</li>
+<li>Validação de datas e conflitos entre reservas pendentes, confirmadas e bloqueios.
+</li>
+<li>Persistência em SQLite e transações para impedir sobreposição na gravação.
+</li>
+<li>Acesso administrativo com sessão, expiração e senha configurada fora do código.
+</li>
+<li>Confirmação ou cancelamento manual e bloqueio de quartos por período.
+</li>
+<li>Mensagens de erro e sucesso, foco visível, rótulos e navegação por teclado.
+</li>
+</ul>
+<h2>Por que uma stack pequena?
+</h2>
+<p>HTML, CSS e JavaScript mantêm a interface editável sem compilação. Node.js 24 serve as páginas e a API; o SQLite armazena os dados em um arquivo local. A interface não depende de bibliotecas ou fontes externas. A versão de hospedagem usa Cloudflare Workers e D1, com persistência na nuvem e limites do plano gratuito.
+</p>
+<p>O visual usa vetores originais e fontes do sistema para carregar sem depender de redes de terceiros. A arquitetura foi escolhida para manutenção em um computador com i5-3470 e 16 GB de RAM.
+</p>
+<h2>Decisões e limites
+</h2>
+<p>Uma solicitação pendente ocupa provisoriamente o quarto. A liberação é manual ao cancelar; na versão local não existe expiração automática. A versão pública remove os registros de teste após sete dias. O intervalo inclui o check-in e exclui o check-out, permitindo a entrada de outro hóspede no dia da saída.
+</p>
+<p>Os três quartos são unidades individuais, não categorias com estoque múltiplo. Cada estadia ou bloqueio aceita até 30 noites. Não há pagamento, integração com canais, e-mails, WhatsApp ou confirmação automática.
+</p>
+<h2>Antes de atender clientes reais
+</h2>
+<p>Seriam necessários infraestrutura dimensionada, domínio, credenciais próprias, backup com restauração testada e revisão de segurança. Também seria preciso definir operação, tarifas, regras de cancelamento, tratamento de dados pessoais e textos reais. As comunicações com hóspedes exigiriam configuração e testes próprios.
+</p>
+<h2>A interface em uso
+</h2>
+<p>Capturas reais do navegador: consulta de acomodações e recebimento de uma solicitação pendente no celular.
+</p>
+<div class="capture-grid"><img class="case-image" src="/capturas/acomodacoes-desktop.jpg" loading="lazy" alt="Busca no desktop com três acomodações e valores demonstrativos"><img class="case-image" src="/capturas/solicitacao-mobile.jpg" loading="lazy" alt="Solicitação recebida no celular com status pendente e sem pagamento">
+</div>
+<h2>Veja o fluxo completo</h2><p><a href="https://www.freelancer.com/portfolio-items/13646954-guesthouse-booking-website-and-admin">Ver apresentação pública e vídeo do projeto</a></p><h2>Resultado demonstrável
+</h2>
+<p>O resultado é um fluxo completo para avaliação, acompanhado de testes funcionais e capturas de tela. Não há métricas de conversão, clientes atendidos ou resultados financeiros atribuídos ao projeto.
+</p>
+<div class="actions"><a class="button" href="/pousada/">Experimentar o fluxo</a><a class="button secondary" href="/">Voltar ao portfólio</a>
+</div>
+</article>
+</div>
+</main>
+<footer class="footer wrap">
+<p>Pousada Entre Folhas · Projeto autoral de demonstração
+</p><a href="/#contato">Contato profissional</a>
+</footer>
+</body>
+</html>
+
