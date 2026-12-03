@@ -1,0 +1,61 @@
+# Wilian Barbosa · Engineering portfolio
+
+**Software que resolve problemas de operação — com regras de negócio, testes e decisões explicadas.**
+
+Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóstico técnico, testes funcionais e automação. Este portfólio reúne projetos de software que desenvolvo com apoio de IA/Codex, com código disponível para inspeção e cenários reproduzíveis.
+
+[LinkedIn](https://www.linkedin.com/in/wilianbarbosa/) · [Oficora](https://oficora.com.br) · [Testes e evidências](docs/validation.md) · [English overview](docs/overview-en.md)
+
+## Comece pelo problema que interessa à sua equipe
+
+| Projeto | Problema resolvido | Evidência para explorar |
+|---|---|---|
+| [Entre Folhas — reservas full stack](projects/booking) | Impedir duas reservas para o mesmo quarto e período | API HTTP, transação SQLite, teste de concorrência, interface responsiva |
+| [Barbosa Capital — núcleo financeiro](projects/ledger) | Preservar valores e histórico ao importar e conciliar dados | Python, SQL, centavos inteiros, idempotência, CSV/OFX, 31 testes |
+| [Oficora — política de cache PWA](projects/pwa) | Oferecer instalação e recuperação offline sem armazenar conteúdo privado | Service worker real, cache restrito, 10 testes isolados |
+
+![Interface real do projeto fictício Entre Folhas](docs/images/booking.jpg)
+
+## O que está disponível aqui
+
+- **Full stack / backend:** aplicação de reservas executável, API, persistência, autenticação e regras transacionais.
+- **Dados / automação:** importação estruturada, revisão de duplicidades, conciliação e demonstração financeira com dados inteiramente fictícios.
+- **QA:** testes que verificam conflitos, persistência, integridade, acesso não autenticado e comportamento offline. [Mapa de riscos e testes](docs/quality.md).
+- **Engenharia:** [decisões e alternativas](docs/decisions.md), limites conhecidos e comandos para reproduzir cada entrega.
+
+## Executar
+
+Requisitos: Node.js 24.18+ da linha 24; Python 3.12 para o núcleo financeiro.
+
+```sh
+# Reservas: testes e aplicação local
+cd projects/booking
+npm test
+npm start
+# Abra http://localhost:3000/pousada/
+```
+
+```sh
+# PWA: testes do service worker, sem acessar a produção
+cd projects/pwa
+node --test tests/test-sw.cjs
+```
+
+```sh
+# Núcleo financeiro: ambiente independente
+cd projects/ledger
+python -m venv .venv
+# Windows: .venv\Scripts\activate
+# Linux/macOS: source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest -q
+python demo.py
+```
+
+## Escopo e autoria
+
+Entre Folhas é um negócio fictício e não recebe pagamentos. O núcleo financeiro é uma extração demonstrativa do Barbosa Capital; não contém contas, extratos reais ou conectores bancários. Oficora é uma plataforma existente; aqui está publicada somente a camada pública selecionada da PWA, e os testes não alteram o site.
+
+Projetos autorais de Wilian Barbosa desenvolvidos com apoio de IA/Codex. O objetivo é tornar decisões, implementação e validação discutíveis em uma entrevista técnica. Não há alegação de clientes atendidos, receita, escala de produção ou domínio de stacks ausentes deste código.
+
+Validação local em 02/12/2026: **43 testes aprovados** — 2 de reservas, 31 do núcleo financeiro e 10 de PWA. Consulte os limites da verificação em [validation.md](docs/validation.md). A execução no GitHub Actions tem seu próprio resultado, disponível na aba Actions.
