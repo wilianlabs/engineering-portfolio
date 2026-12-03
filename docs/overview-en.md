@@ -1,6 +1,6 @@
 # Engineering portfolio — Wilian Barbosa
 
-Computer Engineering student with a background in technical diagnostics, functional testing and automation. These author-led projects were developed with AI/Codex assistance. The repository provides inspectable source, repeatable tests and explicit limitations.
+Computer Engineering student with a background in technical diagnostics, functional testing and automation. The repository provides inspectable source, repeatable tests and explicit limitations.
 
 | Case | Engineering focus | Evidence |
 |---|---|---|
