@@ -18,6 +18,11 @@ jobs:
           npm ci
           npm run build
           npm test
+      - name: Test checkout signing and durable order state
+        working-directory: projects/checkout
+        run: |
+          npm ci
+          npm test
       - name: Task board rules and persistence
         working-directory: projects/task-board
         run: node --test test/*.test.js
