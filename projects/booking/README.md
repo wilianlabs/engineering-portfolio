@@ -2,7 +2,20 @@
 
 **Uma experiência de reserva completa para uma pousada fictícia.** React, JavaScript, Node.js HTTP, SQLite e HTML/CSS responsivo. Backend baseado nas bibliotecas do Node; interface React empacotada localmente.
 
-## Interface React
+## Ampliação 2.0.0: contas, visitas e mensagens locais
+
+Além das reservas de hospedagem, `/pousada/agenda` oferece cadastro/login/logout e agenda de visitas por horário. Cada conta consulta e altera somente suas visitas. Conflitos são verificados em transação; versões detectam edições simultâneas. As visitas não ocupam quartos e são independentes das estadias.
+
+Cadastro e alterações geram tarefas persistentes. Em outro terminal, execute `npm run worker`; consulte `/pousada/mensagens` com a senha administrativa. A entrega é feita exclusivamente em caixa local: nenhum e-mail é enviado à internet. `node worker.js --once` processa uma tarefa; `.env.example` explica configuração.
+
+- [Projeto 01: relatório didático e arquitetura](docs/RELATORIO-TECNICO-DIDATICO.md)
+- [Projeto 02: fila, retentativas e demonstração](docs/02-FILA-DE-EMAILS.md)
+- [Projeto 06: site, formulário e medição](docs/06-SITE-E-FORMULARIO.md)
+- [Rotas e requisições de exemplo](docs/API.md)
+
+Validação da versão 2.0.0: **7 testes de topo aprovados**, incluindo regressões, autorização entre contas, concorrência, versões, persistência e fila. Navegador verificou cadastro/criação/edição e largura móvel; aparelho Android não testado. A aplicação continua local; esta ampliação não foi implantada em hospedagem pública.
+
+### Interface React de reservas
 
 Uma interface alternativa em React utiliza a mesma API em `/pousada/react`. Inclui busca por datas/hóspedes, seleção de acomodação, envio e protocolo pendente. Exibe erros do servidor, descarta respostas de consultas obsoletas e solicita nova busca quando o servidor retorna conflito 409. O preço enviado pelo navegador não participa do cálculo do servidor.
 
@@ -66,4 +79,4 @@ O teste HTTP cria seu próprio banco temporário e cobre duas requisições simu
 
 ## Limites
 
-Não inclui pagamento, e-mail, integração com canais de reserva, múltiplos administradores, recuperação de senha ou operação de alta disponibilidade. Sessões ficam em memória. O projeto não foi qualificado para produção pública. Os vídeos do projeto original não integram esta distribuição; veja o [portfólio público com apresentação](https://www.freelancer.com/portfolio-items/13646954-guesthouse-booking-website-and-admin).
+Não inclui pagamento, envio de e-mail externo, integração com canais de reserva, múltiplos administradores, recuperação de senha ou operação de alta disponibilidade. Sessões administrativas ficam em memória; as sessões de clientes da agenda persistem no SQLite e expiram em quatro horas. O projeto não foi qualificado para produção pública. Os vídeos do projeto original não integram esta distribuição; veja o [portfólio público com apresentação](https://www.freelancer.com/portfolio-items/13646954-guesthouse-booking-website-and-admin).

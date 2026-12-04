@@ -1,5 +1,11 @@
 # Validação da distribuição pública
 
+## Ampliação Entre Folhas 2.0.0 — 04/12/2026
+
+7 testes Node aprovados (agenda/contas/fila e regressão das reservas/React). Isolamento entre usuários, concorrência, versões, logout, persistência, deduplicação, recuperação de lease e limite de três tentativas verificados. Cadastro, criação e edição de visita conferidos no navegador, inclusive layout de uma coluna em largura de 390 px. Worker separado entregou mensagens na caixa local. Não houve envio de e-mail externo nem teste em aparelho Android.
+
+[Relatórios e evidências](../projects/booking/docs/RELATORIO-TECNICO-DIDATICO.md) · [Medição HTTP local](../projects/booking/docs/http-measurement.json). Medição não equivale a renderização/Core Web Vitals. Versão local ampliada, sem novo deploy público.
+
 ## Atualização de 04/12/2026
 
 - Build React concluído com React/React DOM 19.3.1 e esbuild 0.28.2, versões fixadas no lockfile.

@@ -2,7 +2,7 @@ import { DatabaseSync } from 'node:sqlite';
 export { rooms, dates, today, fail } from './domain.js';
 export function openStore(path) {
   const db = new DatabaseSync(path);
-  db.exec(`PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000;
+  db.exec(`PRAGMA journal_mode=WAL; PRAGMA busy_timeout=5000; PRAGMA foreign_keys=ON;
     CREATE TABLE IF NOT EXISTS reservations (
       id TEXT PRIMARY KEY, room_id INTEGER NOT NULL CHECK(room_id BETWEEN 1 AND 3),
       check_in TEXT NOT NULL, check_out TEXT NOT NULL, guests INTEGER NOT NULL,

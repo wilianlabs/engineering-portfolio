@@ -1,0 +1,57 @@
+{
+  "measuredAt": "2026-12-04T05:49:32.476Z",
+  "runtime": "v24.18.0",
+  "platform": "win32",
+  "base": "http://127.0.0.1:3000",
+  "conditions": "Loopback; uma requisição de aquecimento e dez medidas sequenciais por recurso; sem limitação de CPU/rede; inclui leitura do corpo; não mede renderização/Core Web Vitals; outros processos podem afetar resultados.",
+  "results": [
+    {
+      "path": "/pousada/",
+      "bytes": 6281,
+      "medianMs": 8.98,
+      "maxMs": 17.21
+    },
+    {
+      "path": "/assets/style.css",
+      "bytes": 17765,
+      "medianMs": 15.59,
+      "maxMs": 19.25
+    },
+    {
+      "path": "/assets/booking.js",
+      "bytes": 4480,
+      "medianMs": 15.47,
+      "maxMs": 18.82
+    },
+    {
+      "path": "/assets/common.js",
+      "bytes": 836,
+      "medianMs": 13.62,
+      "maxMs": 16.22
+    },
+    {
+      "path": "/assets/paisagem.svg",
+      "bytes": 2287,
+      "medianMs": 16.03,
+      "maxMs": 18.26
+    },
+    {
+      "path": "/assets/quarto.svg",
+      "bytes": 1217,
+      "medianMs": 15.88,
+      "maxMs": 16.97
+    },
+    {
+      "path": "/pousada/agenda",
+      "bytes": 3024,
+      "medianMs": 15.7,
+      "maxMs": 17.86
+    },
+    {
+      "path": "/assets/agenda.js",
+      "bytes": 3783,
+      "medianMs": 16.25,
+      "maxMs": 16.88
+    }
+  ]
+}

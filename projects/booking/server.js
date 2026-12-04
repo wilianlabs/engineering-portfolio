@@ -4,6 +4,7 @@ import { dirname, resolve, extname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { randomBytes, scryptSync, timingSafeEqual } from 'node:crypto';
 import { openStore, rooms, dates, today, fail } from './store.js';
+import { customerRoutes } from './customer.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '../..');
@@ -12,7 +13,7 @@ const text = (v, min, max, field) => {
   if (typeof v !== 'string' || v.trim().length < min || v.trim().length > max) fail(`Confira o campo ${field}.`);
   return v.trim();
 };
-export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), password = process.env.ADMIN_PASSWORD || token(), secure = process.env.COOKIE_SECURE === '1'} = {}) {
+export async function createApp({dbPath = process.env.DB_PATH || resolve(here,'data/reservas.sqlite'), password = process.env.ADMIN_PASSWORD || token(), secure = process.env.COOKIE_SECURE === '1'} = {}) {
   if (password.length < 12 || password.length > 256) throw new Error('ADMIN_PASSWORD deve ter entre 12 e 256 caracteres.');
   if (dbPath !== ':memory:') await mkdir(dirname(dbPath), {recursive:true});
   const {db, conflict, transaction} = openStore(dbPath);
@@ -34,6 +35,7 @@ export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), 
     try { const value=JSON.parse(raw); if (!value || Array.isArray(value) || typeof value !== 'object') throw Error(); return value; }
     catch { fail('Dados inválidos.'); }
   }
+  const customers=customerRoutes({db,transaction},{secure,rate,body});
   const server = http.createServer(async (req,res) => {
     res.setHeader('X-Content-Type-Options','nosniff');
     res.setHeader('Referrer-Policy','same-origin');
@@ -53,6 +55,7 @@ export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), 
         if (origin && origin !== (allowedOrigin || `http://${host}`)) fail('Origem não autorizada.',403);
       }
       if (path.startsWith('/api/')) {
+        if(await customers(req,res,path,send)) return;
         const sid = /(?:^|;\s*)session=([a-f0-9]+)/.exec(req.headers.cookie || '')?.[1];
         const session = sessions.get(sid);
         const authenticated = session && session.expires > Date.now();
@@ -92,6 +95,10 @@ export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), 
           sessions.delete(sid); res.setHeader('Set-Cookie',`session=; HttpOnly; SameSite=Strict; Path=/; Max-Age=0${secure ? '; Secure' : ''}`); return send(200,{ok:true});
         }
         if (path === '/api/admin/state' && req.method === 'GET') return send(200,{rooms,reservations:db.prepare('SELECT * FROM reservations ORDER BY created_at DESC,rowid DESC').all(),blocks:db.prepare('SELECT * FROM blocks ORDER BY check_in').all()});
+        if (path === '/api/admin/mail' && req.method === 'GET') return send(200,{
+          jobs:db.prepare('SELECT id,event_key,recipient,subject,state,attempts,last_error FROM mail_jobs ORDER BY id DESC LIMIT 100').all(),
+          mailbox:db.prepare('SELECT * FROM demo_mailbox ORDER BY job_id DESC LIMIT 100').all()
+        });
         const statusMatch=path.match(/^\/api\/admin\/reservations\/([A-F0-9]+)$/);
         if (statusMatch && req.method === 'PATCH') {
           const b=await body(req);
@@ -126,6 +133,8 @@ export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), 
       else if (path === '/portfolio/caso-pousada.html') file=resolve(root,'portfolio/caso-pousada.html');
       else if (path === '/pousada/' || path === '/pousada/index.html') file=resolve(here,'public/index.html');
       else if (path === '/pousada/react') file=resolve(here,'public/react.html');
+      else if (path === '/pousada/agenda') file=resolve(here,'public/agenda.html');
+      else if (path === '/pousada/mensagens') file=resolve(here,'public/mail.html');
       else if (path === '/pousada/admin' || path === '/pousada/admin.html') file=resolve(here,'public/admin.html');
       else if (/^\/assets\/[a-z0-9-]+\.(css|js|svg)$/.test(path)) file=resolve(here,'public',path.slice(1));
       else if (/^\/capturas\/[a-z0-9-]+\.jpg$/.test(path)) file=resolve(root,'materiais/capturas',path.split('/').pop());

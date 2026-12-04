@@ -1,0 +1,6 @@
+import {api,escapeHTML} from './common.js';
+const $=s=>document.querySelector(s);
+async function refresh(){try{const {jobs,mailbox}=await api('/api/admin/mail');$('#jobs').innerHTML='<h2>Fila</h2>'+ (jobs.length?jobs.map(j=>`<article class="visit"><strong>#${j.id} · ${escapeHTML(j.subject)}</strong><p>${escapeHTML(j.recipient)} — ${escapeHTML(j.state)} · tentativas: ${j.attempts}</p><p>${escapeHTML(j.last_error||'')}</p></article>`).join(''):'<p>Fila vazia. Crie uma conta fictícia na agenda.</p>')+'<h2>Entregues localmente</h2>'+mailbox.map(m=>`<article class="visit"><strong>${escapeHTML(m.subject)}</strong><p>${escapeHTML(m.recipient)}</p><p>${escapeHTML(m.message)}</p></article>`).join('');$('#notice').textContent='Estado atualizado.';}catch(error){$('#notice').textContent=error.message;}}
+$('#login').onsubmit=async event=>{event.preventDefault();const button=event.currentTarget.querySelector('button');button.disabled=true;try{await api('/api/login',{method:'POST',body:JSON.stringify(Object.fromEntries(new FormData(event.currentTarget)))});$('#login').reset();await refresh();}catch(error){$('#notice').textContent=error.message;}finally{button.disabled=false;}};
+$('#refresh').onclick=refresh;
+refresh();

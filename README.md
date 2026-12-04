@@ -6,6 +6,8 @@ Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóst
 
 [LinkedIn](https://www.linkedin.com/in/wilianbarbosa/) · [Oficora](https://oficora.com.br) · [Testes e evidências](docs/validation.md) · [English overview](docs/overview-en.md)
 
+Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com contas**, **fila persistente de mensagens locais** e documentação do **site com formulário e medição HTTP**. [Índice dos relatórios didáticos](docs/INDICE-ESTUDO.md). Os demais projetos da expansão ainda não estão apresentados como concluídos. Código no GitHub não implica demonstração online disponível.
+
 ## Comece pelo problema que interessa à sua equipe
 
 | Projeto | Problema resolvido | Evidência para explorar |

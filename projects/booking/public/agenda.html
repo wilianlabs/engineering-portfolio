@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Minha agenda · Entre Folhas</title><meta name="description" content="Agenda demonstrativa de visitas à Pousada Entre Folhas.">
+<link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/agenda.css">
+<script type="module" src="/assets/agenda.js"></script></head>
+<body><a class="skip" href="#conteudo">Pular para o conteúdo</a><div class="demo-bar">Demonstração · Use nome e e-mail fictícios. Nenhum e-mail real é enviado.</div>
+<header class="header wrap"><a class="brand" href="/pousada/">❧ entre folhas</a><nav aria-label="Principal"><a href="/pousada/">Hospedagem</a><a href="/">Portfólio</a></nav></header>
+<main id="conteudo" class="wrap section"><span class="eyeline">Conheça nosso refúgio</span><h1>Uma visita,<br>no seu tempo.</h1>
+<p>Agende uma visita guiada de até três horas. Cada horário recebe um grupo por vez. Esta agenda é separada das reservas de hospedagem.</p>
+<p id="notice" class="notice" role="status" aria-live="polite"></p>
+<section id="auth" class="agenda-grid" aria-label="Acesso à conta">
+<form id="login" class="agenda-card"><h2>Já tenho conta</h2><label>E-mail<input name="email" type="email" autocomplete="username" required maxlength="120"></label><label>Senha<input name="password" type="password" autocomplete="current-password" required minlength="12" maxlength="128"></label><button>Entrar</button></form>
+<form id="register" class="agenda-card"><h2>Primeira visita</h2><label>Nome de demonstração<input name="name" autocomplete="name" required minlength="2" maxlength="80" placeholder="Visitante Exemplo"></label><label>E-mail fictício<input name="email" type="email" autocomplete="username" required maxlength="120" placeholder="visita@example.invalid"></label><label>Senha (12 a 128 caracteres)<input name="password" type="password" autocomplete="new-password" required minlength="12" maxlength="128"></label><button>Criar conta</button></form>
+</section>
+<section id="account" hidden><div class="section-head"><h2 id="greeting"></h2><button id="logout" class="secondary">Sair</button></div>
+<div class="agenda-grid"><form id="visit" class="agenda-card"><h2 id="form-title">Agendar visita</h2><p>Horários exibidos no fuso deste dispositivo: <strong id="timezone"></strong>.</p><label>Início<input type="datetime-local" name="start" required></label><label>Fim<input type="datetime-local" name="end" required></label><button id="save">Agendar</button><button id="discard" type="button" class="secondary" hidden>Descartar edição</button></form>
+<section class="agenda-card" aria-labelledby="list-title"><h2 id="list-title">Minhas visitas</h2><button id="refresh" class="secondary">Atualizar lista</button><div id="visits" aria-live="polite"></div></section></div></section>
+</main><footer class="footer wrap"><p>Entre Folhas · Pousada fictícia, software demonstrável.</p></footer></body></html>
