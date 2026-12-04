@@ -8,5 +8,6 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 1 | 06 — site Entre Folhas | HTML/CSS, formulário, HTTP, validação, desempenho | [Site e formulário](../projects/booking/docs/06-SITE-E-FORMULARIO.md) |
 | 2 | 01 — agenda autenticada | Sessão, autorização, SQL, transação e versão | [Agenda e contas](../projects/booking/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 3 | 02 — fila de mensagens | Produtor/consumidor, outbox, lease, retentativa e idempotência | [Fila persistente](../projects/booking/docs/02-FILA-DE-EMAILS.md) |
+| 4 | 10 — limpeza de planilhas | CSV/TSV, Decimal, políticas, duplicidade e trilha de alterações | [Linha clara](../projects/sheet-cleaner/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 03, 05 e 07–15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os itens 03, 05, 07–09 e 11–15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.

@@ -1,0 +1,7 @@
+id,nome,data,valor
+ a-1 ,  ANA   EXEMPLO ,2026-12-01,"1.234,56"
+A-1,Ana Exemplo,2026-12-01,"1234,56"
+A-1,Ana Exemplo,2026-12-01,"999,00"
+B-2,Bruno Exemplo,03/04/2026,"15,50"
+C-3,,2026-02-30,NaN
+D-4,=FORMULA_DE_TESTE(),15/11/2026,"-25,00"

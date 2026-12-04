@@ -13,6 +13,7 @@ Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com co
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
 | [Passo a passo — quadro de tarefas](projects/task-board) | Organizar tarefas por etapa com persistência pessoal | Arrastar e soltar, seletor acessível, localStorage, testes e relatório |
+| [Linha clara — limpeza de planilhas](projects/sheet-cleaner) | Revisar formatos e exceções antes de analisar dados | CSV/TSV, prévia, normalização explícita, auditoria e exportação protegida |
 | [Entre Folhas — reservas full stack](projects/booking) | Impedir duas reservas para o mesmo quarto e período | React, API HTTP, transação SQLite e teste de concorrência |
 | [Barbosa Capital — núcleo financeiro](projects/ledger) | Preservar valores e histórico ao importar e conciliar dados | Python, SQL, centavos inteiros, idempotência, CSV/OFX, 31 testes |
 | [Oficora — política de cache PWA](projects/pwa) | Oferecer instalação e recuperação offline sem armazenar conteúdo privado | Service worker real, cache restrito, 10 testes isolados |
