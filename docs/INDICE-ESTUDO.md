@@ -14,5 +14,6 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 7 | 13 — notas para planilha | MIME, XML, persistência, idempotência e auditoria | [Notas em ordem](../projects/invoice-importer/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 8 | 03 — checkout de teste | Sessões hospedadas, assinatura, estado e idempotência; validação remota pendente | [Oficina](../projects/checkout/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 9 | 14 — classificador | Atributos textuais, contagens, avaliação, erros e limites | [Entre linhas](../projects/review-classifier/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 10 | 15 — busca semântica latente | TF-IDF, SVD, vetores, ranking e reconstrução | [Entre documentos](../projects/semantic-search/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 07–09, 12 e 15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os itens 07–09 e 12 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.

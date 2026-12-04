@@ -1,0 +1,229 @@
+{
+  "scope": "Consultas didáticas fixas; ranking por trecho, documentos podem se repetir. Glossário também pode ser relevante.",
+  "queries": [
+    {
+      "query": "resgatar documentos excluídos",
+      "expected_source": "backup.md",
+      "lexical": [
+        {
+          "source": "glossario.md",
+          "score": 0.376712
+        },
+        {
+          "source": "backup.md",
+          "score": 0.096364
+        },
+        {
+          "source": "backup.md",
+          "score": 0.08615
+        }
+      ],
+      "semantic": [
+        {
+          "source": "glossario.md",
+          "score": 0.999285
+        },
+        {
+          "source": "backup.md",
+          "score": 0.998908
+        },
+        {
+          "source": "backup.md",
+          "score": 0.952869
+        },
+        {
+          "source": "planilhas.md",
+          "score": 0.17969
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.030931
+        }
+      ]
+    },
+    {
+      "query": "trabalho assíncrono execução posterior",
+      "expected_source": "filas.md",
+      "lexical": [
+        {
+          "source": "glossario.md",
+          "score": 0.481146
+        },
+        {
+          "source": "filas.md",
+          "score": 0.192761
+        }
+      ],
+      "semantic": [
+        {
+          "source": "glossario.md",
+          "score": 0.998083
+        },
+        {
+          "source": "filas.md",
+          "score": 0.997494
+        },
+        {
+          "source": "filas.md",
+          "score": 0.6571
+        },
+        {
+          "source": "acesso.md",
+          "score": 0.153048
+        },
+        {
+          "source": "planilhas.md",
+          "score": 0.141524
+        }
+      ]
+    },
+    {
+      "query": "duas visitas no mesmo horário",
+      "expected_source": "agenda.md",
+      "lexical": [
+        {
+          "source": "agenda.md",
+          "score": 0.307881
+        },
+        {
+          "source": "agenda.md",
+          "score": 0.157673
+        }
+      ],
+      "semantic": [
+        {
+          "source": "agenda.md",
+          "score": 0.992525
+        },
+        {
+          "source": "agenda.md",
+          "score": 0.930087
+        },
+        {
+          "source": "planilhas.md",
+          "score": 0.696361
+        },
+        {
+          "source": "acesso.md",
+          "score": 0.065423
+        },
+        {
+          "source": "pagamento.md",
+          "score": 0.048188
+        }
+      ]
+    },
+    {
+      "query": "quem pode consultar pedidos de outra pessoa",
+      "expected_source": "acesso.md",
+      "lexical": [
+        {
+          "source": "acesso.md",
+          "score": 0.443181
+        }
+      ],
+      "semantic": [
+        {
+          "source": "acesso.md",
+          "score": 0.999286
+        },
+        {
+          "source": "acesso.md",
+          "score": 0.961976
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.30291
+        },
+        {
+          "source": "agenda.md",
+          "score": 0.241132
+        },
+        {
+          "source": "pagamento.md",
+          "score": 0.150395
+        }
+      ]
+    },
+    {
+      "query": "confirmar valor pago pelo provedor",
+      "expected_source": "pagamento.md",
+      "lexical": [
+        {
+          "source": "pagamento.md",
+          "score": 0.244338
+        },
+        {
+          "source": "pagamento.md",
+          "score": 0.227371
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.139701
+        },
+        {
+          "source": "planilhas.md",
+          "score": 0.074657
+        }
+      ],
+      "semantic": [
+        {
+          "source": "pagamento.md",
+          "score": 0.952048
+        },
+        {
+          "source": "pagamento.md",
+          "score": 0.872903
+        },
+        {
+          "source": "planilhas.md",
+          "score": 0.763829
+        },
+        {
+          "source": "filas.md",
+          "score": 0.589125
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.451305
+        }
+      ]
+    },
+    {
+      "query": "datas ambíguas e células vazias",
+      "expected_source": "planilhas.md",
+      "lexical": [
+        {
+          "source": "planilhas.md",
+          "score": 0.465839
+        }
+      ],
+      "semantic": [
+        {
+          "source": "planilhas.md",
+          "score": 0.999386
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.829121
+        },
+        {
+          "source": "filas.md",
+          "score": 0.647664
+        },
+        {
+          "source": "pagamento.md",
+          "score": 0.54873
+        },
+        {
+          "source": "sensores.md",
+          "score": 0.482858
+        }
+      ]
+    }
+  ],
+  "top1": {
+    "lexical": 0.6666666666666666,
+    "semantic": 0.6666666666666666
+  }
+}

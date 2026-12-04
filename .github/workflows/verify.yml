@@ -56,6 +56,11 @@ jobs:
       - name: Review classifier split and inference
         working-directory: projects/review-classifier
         run: python -m unittest -v
+      - name: Semantic retrieval and index reconstruction
+        working-directory: projects/semantic-search
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest -v
       - name: Financial integrity
         working-directory: projects/ledger
         run: python -m pytest -q
