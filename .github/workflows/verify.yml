@@ -18,6 +18,9 @@ jobs:
           npm ci
           npm run build
           npm test
+      - name: Task board rules and persistence
+        working-directory: projects/task-board
+        run: node --test test/*.test.js
       - name: Spreadsheet preparation rules
         working-directory: projects/ledger/process-automation
         run: node --test test-triage.cjs
