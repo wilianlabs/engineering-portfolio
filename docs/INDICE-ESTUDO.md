@@ -9,5 +9,7 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 2 | 01 — agenda autenticada | Sessão, autorização, SQL, transação e versão | [Agenda e contas](../projects/booking/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 3 | 02 — fila de mensagens | Produtor/consumidor, outbox, lease, retentativa e idempotência | [Fila persistente](../projects/booking/docs/02-FILA-DE-EMAILS.md) |
 | 4 | 10 — limpeza de planilhas | CSV/TSV, Decimal, políticas, duplicidade e trilha de alterações | [Linha clara](../projects/sheet-cleaner/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 5 | 05 — API pública | HTTP, estados assíncronos, adaptação, unidades e SVG | [Tempo em contexto](../projects/public-dashboard/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 6 | 11 — IBGE | Metadados, séries, chaves municipais e período de referência | [Municípios em contexto](../projects/ibge-dashboard/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 03, 05, 07–09 e 11–15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os itens 03, 07–09 e 12–15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.

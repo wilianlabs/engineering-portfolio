@@ -21,6 +21,9 @@ jobs:
       - name: Task board rules and persistence
         working-directory: projects/task-board
         run: node --test test/*.test.js
+      - name: Public dashboards contracts and transport
+        working-directory: projects/dashboard-kit
+        run: node --test test-data.mjs ../public-dashboard/test/*.test.js ../ibge-dashboard/test/*.test.js
       - name: Spreadsheet preparation rules
         working-directory: projects/ledger/process-automation
         run: node --test test-triage.cjs

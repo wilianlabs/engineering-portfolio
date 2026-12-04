@@ -1,0 +1,163 @@
+{
+  "source": "IBGE, SIDRA tabela 4714, Censo 2022",
+  "docs": "https://servicodados.ibge.gov.br/api/docs/agregados?versao=3",
+  "license": "https://www.ibge.gov.br/acesso-informacao/dados-abertos.html",
+  "capturedAt": "2026-12-04T06:08:33.534Z",
+  "payloads": {
+    "parana": [
+      {
+        "id": "93",
+        "variavel": "População residente",
+        "unidade": "Pessoas",
+        "resultados": [
+          {
+            "classificacoes": [],
+            "series": [
+              {
+                "localidade": {
+                  "id": "4106902",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Curitiba (PR)"
+                },
+                "serie": {
+                  "2022": "1773718"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4113700",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Londrina (PR)"
+                },
+                "serie": {
+                  "2022": "555965"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4115200",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Maringá (PR)"
+                },
+                "serie": {
+                  "2022": "409657"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "6318",
+        "variavel": "Área da unidade territorial",
+        "unidade": "Quilômetros quadrados",
+        "resultados": [
+          {
+            "classificacoes": [],
+            "series": [
+              {
+                "localidade": {
+                  "id": "4106902",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Curitiba (PR)"
+                },
+                "serie": {
+                  "2022": "434.892"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4113700",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Londrina (PR)"
+                },
+                "serie": {
+                  "2022": "1652.569"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4115200",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Maringá (PR)"
+                },
+                "serie": {
+                  "2022": "487.012"
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "614",
+        "variavel": "Densidade demográfica",
+        "unidade": "Habitante por quilômetro quadrado",
+        "resultados": [
+          {
+            "classificacoes": [],
+            "series": [
+              {
+                "localidade": {
+                  "id": "4106902",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Curitiba (PR)"
+                },
+                "serie": {
+                  "2022": "4078.53"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4113700",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Londrina (PR)"
+                },
+                "serie": {
+                  "2022": "336.42"
+                }
+              },
+              {
+                "localidade": {
+                  "id": "4115200",
+                  "nivel": {
+                    "id": "N6",
+                    "nome": "Município"
+                  },
+                  "nome": "Maringá (PR)"
+                },
+                "serie": {
+                  "2022": "841.16"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

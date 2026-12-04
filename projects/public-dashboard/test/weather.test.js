@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {normalize,url} from '../public/config.js';
+import {chartRows} from '../../dashboard-kit/chart.js';
+const raw={daily_units:{temperature_2m_max:'°C',temperature_2m_min:'°C',precipitation_sum:'mm'},daily:{time:['2026-12-01','2026-12-02'],temperature_2m_max:[22,null],temperature_2m_min:[12,-3],precipitation_sum:[0,4.5]}};
+test('mantém ausência, zero e negativos; filtra sem transformar o conjunto',()=>{const data=normalize(raw,'curitiba');assert.equal(data.rows[1].values.maximum,null);assert.equal(data.rows[0].values.rain,0);assert.equal(data.rows[1].values.minimum,-3);assert.equal(chartRows(data.rows,'minimum','02/12').length,1);assert.equal(data.rows.length,2);assert.equal(chartRows(data.rows,'minimum','inexistente').length,0);});
+test('recusa formato/unidade desconhecidos e aceita conjunto vazio',()=>{assert.throws(()=>normalize({daily:{}},'curitiba'));assert.throws(()=>normalize({...raw,daily_units:{...raw.daily_units,precipitation_sum:'inch'}},'curitiba'));assert.equal(normalize({...raw,daily:{time:[],temperature_2m_max:[],temperature_2m_min:[],precipitation_sum:[]}},'curitiba').rows.length,0);assert.match(url('curitiba'),/latitude=-25.43/);assert.throws(()=>url('unknown'));});
