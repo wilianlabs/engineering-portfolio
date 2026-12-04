@@ -11,5 +11,6 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 4 | 10 — limpeza de planilhas | CSV/TSV, Decimal, políticas, duplicidade e trilha de alterações | [Linha clara](../projects/sheet-cleaner/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 5 | 05 — API pública | HTTP, estados assíncronos, adaptação, unidades e SVG | [Tempo em contexto](../projects/public-dashboard/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 6 | 11 — IBGE | Metadados, séries, chaves municipais e período de referência | [Municípios em contexto](../projects/ibge-dashboard/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 7 | 13 — notas para planilha | MIME, XML, persistência, idempotência e auditoria | [Notas em ordem](../projects/invoice-importer/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 03, 07–09 e 12–15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os itens 03, 07–09, 12, 14 e 15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.

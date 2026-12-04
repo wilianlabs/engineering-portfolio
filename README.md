@@ -12,6 +12,7 @@ Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com co
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
+| [Notas em ordem](projects/invoice-importer) | Consolidar anexos XML sem duplicar notas | E-mails sintéticos, SQLite, conflitos, CSV e auditoria HTML |
 | [Tempo em contexto](projects/public-dashboard) | Explorar previsão com unidades e origem claras | API Open-Meteo, filtros, SVG, tabela e amostra explícita |
 | [Municípios em contexto](projects/ibge-dashboard) | Comparar municípios sem misturar períodos ou unidades | Censo 2022, dados oficiais IBGE e tratamento de ausência |
 | [Passo a passo — quadro de tarefas](projects/task-board) | Organizar tarefas por etapa com persistência pessoal | Arrastar e soltar, seletor acessível, localStorage, testes e relatório |
