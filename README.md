@@ -12,6 +12,7 @@ Ampliação com **15 itens implementados e documentados**, incluindo reaproveita
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
+| [Ponte — integração WhatsApp Cloud API](projects/whatsapp-bridge) | Implantar mensageria com rastreabilidade de entrega e falhas | Python, API oficial, webhook assinado, fila SQLite e 17 testes locais; homologação Meta pendente |
 | [Ritmo](projects/habits) | Registrar hábitos sem perder mudanças na interrupção de conexão | Cache PWA, fila local, SQLite, idempotência e conflito por campo |
 | [Passos](projects/walks) | Separar tempo ativo, pausas e ruído de localização | Trajeto fictício, Haversine, histórico local; GPS físico pendente |
 | [Em comum](projects/shared-shopping) | Compartilhar itens sem sobrescrever edições antigas | Código de acesso, versões, dois clientes e notificações condicionais |

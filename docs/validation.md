@@ -1,5 +1,9 @@
 # Validação da distribuição pública
 
+## Ponte — WhatsApp Cloud API — 04/12/2026
+
+17 testes Python aprovados, incluindo concorrência, HMAC, duplicidades, estados fora de ordem, retentativas limitadas, resultados incertos, callback antecipado, persistência e HTTP real em loopback. O teste HTTP exigiu permissão de loopback fora do sandbox; a repetição passou sem alteração para ocultar a restrição. Demonstração sintética gera relatório HTML local. Transporte Meta substituído nos testes; nenhum envio real, credencial Meta, telefone físico ou endpoint HTTPS público foi validado. [Escopo e reprodução](../projects/whatsapp-bridge/README.md).
+
 ## Ampliação Entre Folhas 2.0.0 — 04/12/2026
 
 7 testes Node aprovados (agenda/contas/fila e regressão das reservas/React). Isolamento entre usuários, concorrência, versões, logout, persistência, deduplicação, recuperação de lease e limite de três tentativas verificados. Cadastro, criação e edição de visita conferidos no navegador, inclusive layout de uma coluna em largura de 390 px. Worker separado entregou mensagens na caixa local. Não houve envio de e-mail externo nem teste em aparelho Android.

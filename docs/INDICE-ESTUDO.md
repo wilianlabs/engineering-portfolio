@@ -21,3 +21,7 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 14 | 09 — compras compartilhadas | Código de acesso, versões, concorrência, polling e notificações | [Em comum](../projects/shared-shopping/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
 Os quinze itens têm código e relatório. Integração remota Stripe e verificações físicas Android/GPS/notificações permanecem pendentes, conforme [matriz de entregas](AMPLIACAO-15.md). A preparação individual para entrevistas permanece fora deste repositório público.
+
+## Case adicional — implantação de mensageria
+
+[Ponte — WhatsApp Cloud API](../projects/whatsapp-bridge): [arquitetura e leitura do código](../projects/whatsapp-bridge/docs/ARQUITETURA.md), [implantação e diagnóstico](../projects/whatsapp-bridge/docs/IMPLANTACAO.md). Dezessete testes locais aprovados; validação remota Meta pendente. Integração oficial de templates, assinatura de webhook, persistência, deduplicação e resultados incertos.
