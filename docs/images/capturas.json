@@ -1,0 +1,106 @@
+[
+  {
+    "file": "agenda.jpg",
+    "bytes": 77018,
+    "sha256": "df2b644d29c9c1712b8f2d041ecd0431ed5ff53272d883b7eeb71dbfde5e41dc",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "task-board.jpg",
+    "bytes": 82951,
+    "sha256": "ed285bddb0f61f92096ed7c469fd9ec05e7aad3caf9ff52a257d168619fa32a5",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "sheet-cleaner.jpg",
+    "bytes": 202165,
+    "sha256": "6e0229c76fa86d64fd1e9e2034296a8c0e51fd2dc3f18ad1391c689f38c6c764",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "weather.jpg",
+    "bytes": 178043,
+    "sha256": "857ecd7937cabc3a5a1efca5ecf8f24de47ddd5a6ba5bff4b86276096fc7a3b3",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "ibge.jpg",
+    "bytes": 145629,
+    "sha256": "ccdbc99ef8554895340b4b703ecc3b65241523eaea5ae798c5ed41ebb2a07ff3",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "invoice.jpg",
+    "bytes": 85857,
+    "sha256": "cad911331eb501b38670704064a8c475c18cdc5850768eed61d31189b68e47ea",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "checkout.jpg",
+    "bytes": 63103,
+    "sha256": "9750ed7ebf7532d719461131726fb630595201bff38208371a91c318a5e42a5e",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "reviews.jpg",
+    "bytes": 161327,
+    "sha256": "12d01bd32b33acc584803f5feafc90389bc91790a09357a3822c9a3a43e268b1",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "semantic.jpg",
+    "bytes": 244194,
+    "sha256": "8590d8fc5fae74cd068365a04bd62294c33101ac78bcceae91988fd2306addec",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "cars.jpg",
+    "bytes": 168508,
+    "sha256": "0e61e47a0581d36e36fccdb0602840fdccf3ca869e78734ec7cd63786a790e52",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "habits.jpg",
+    "bytes": 80209,
+    "sha256": "5f85976779cfe78b7b2b1c0ed0dce1be25a465d989d6366a74ada19b0ad07ded",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "walks.jpg",
+    "bytes": 74472,
+    "sha256": "0f6e70c261ab3085eefa831123480aae6bb65b48f130ca4bfab34c2b446f6cd6",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  },
+  {
+    "file": "shopping.jpg",
+    "bytes": 94485,
+    "sha256": "1db86f393a99b459d2a41f623c0acf93b093b852474b90da3df2db8092f00d12",
+    "captured": "2026-12-04",
+    "environment": "navegador desktop, aplicação local",
+    "data": "demonstração sintética ou amostra pública identificada na tela"
+  }
+]

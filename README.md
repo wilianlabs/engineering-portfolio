@@ -6,12 +6,15 @@ Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóst
 
 [LinkedIn](https://www.linkedin.com/in/wilianbarbosa/) · [Oficora](https://oficora.com.br) · [Testes e evidências](docs/validation.md) · [English overview](docs/overview-en.md)
 
-Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com contas**, **fila persistente de mensagens locais** e documentação do **site com formulário e medição HTTP**. [Índice dos relatórios didáticos](docs/INDICE-ESTUDO.md). Os demais projetos da expansão ainda não estão apresentados como concluídos. Código no GitHub não implica demonstração online disponível.
+Ampliação com **15 itens implementados e documentados**, incluindo reaproveitamento do Entre Folhas para agenda, fila e site. [Índice dos relatórios didáticos](docs/INDICE-ESTUDO.md) · [Matriz de entregas e pendências](docs/AMPLIACAO-15.md) · [Capturas reais](docs/images/README.md). Integração remota Stripe e verificações físicas Android/GPS/notificações permanecem pendentes. Código no GitHub não implica demonstração online disponível.
 
 ## Comece pelo problema que interessa à sua equipe
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
+| [Ritmo](projects/habits) | Registrar hábitos sem perder mudanças na interrupção de conexão | Cache PWA, fila local, SQLite, idempotência e conflito por campo |
+| [Passos](projects/walks) | Separar tempo ativo, pausas e ruído de localização | Trajeto fictício, Haversine, histórico local; GPS físico pendente |
+| [Em comum](projects/shared-shopping) | Compartilhar itens sem sobrescrever edições antigas | Código de acesso, versões, dois clientes e notificações condicionais |
 | [Valor em contexto](projects/car-estimator) | Estudar estimativa de preço e limites de regressão | Base licenciada, treino/avaliação por grupo, ridge, MAE e interface em USD |
 | [Entre documentos](projects/semantic-search) | Comparar recuperação lexical e semântica latente | TF-IDF, LSA, importação local, trechos/fontes e reconstrução |
 | [Entre linhas](projects/review-classifier) | Estudar classificação de avaliações e seus erros | Naive Bayes, corpus sintético, lote, avaliação separada e métricas |

@@ -18,3 +18,9 @@ Node 24.18+, sem pacotes externos. Inclua a pasta irmã `dashboard-kit`. Porta e
 Consulta ao vivo e amostra são modos distintos. Uma consulta feita hoje continua mostrando **Censo 2022**, não população atual. Falha de rede exige nova tentativa ou seleção explícita da amostra. Há três municípios no escopo; não há projeções ou séries históricas.
 
 Dois testes do adaptador e dois do transporte compartilhado aprovados. Consulta real, seleção de município/indicador e amostra verificadas no navegador em 04/12/2026. Captura exportada e Android físico ainda pendentes. Não há demonstração online publicada. [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md).
+
+## Captura real
+
+![Municípios em contexto em execução local](../../docs/images/ibge.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

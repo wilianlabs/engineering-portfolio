@@ -18,3 +18,9 @@ Configuração: `settings.mjs` define a porta padrão; a variável opcional `POR
 Escolha cidade, dia em Destaque e indicador. O filtro atua no gráfico e tabela. Falhas permitem nova tentativa; o botão de amostra é explícito e mantém a data original de coleta. A amostra incluída foi obtida da API oficial, não é previsão atual garantida. Não há coleta de localização, contas ou persistência de preferências. Código publicado não significa hospedagem pública.
 
 Dois testes do adaptador e dois do transporte compartilhado aprovados; consulta real, filtro vazio e modo amostra verificados no navegador em 04/12/2026. Falhas de rede/HTTP foram simuladas nos testes. Captura em arquivo e teste físico Android permanecem pendentes. [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md).
+
+## Captura real
+
+![Tempo em contexto em execução local](../../docs/images/weather.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

@@ -16,5 +16,8 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 9 | 14 — classificador | Atributos textuais, contagens, avaliação, erros e limites | [Entre linhas](../projects/review-classifier/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 10 | 15 — busca semântica latente | TF-IDF, SVD, vetores, ranking e reconstrução | [Entre documentos](../projects/semantic-search/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 11 | 12 — estimativa de carros | Licença, preparo, grupos, regressão e erro absoluto | [Valor em contexto](../projects/car-estimator/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 12 | 07 — hábitos offline | Fila local, confirmação, conflitos por campo e exclusão persistente | [Ritmo](../projects/habits/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 13 | 08 — caminhadas | Máquina de estados, sensor, incerteza, Haversine e histórico | [Passos](../projects/walks/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 14 | 09 — compras compartilhadas | Código de acesso, versões, concorrência, polling e notificações | [Em comum](../projects/shared-shopping/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 07–09 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os quinze itens têm código e relatório. Integração remota Stripe e verificações físicas Android/GPS/notificações permanecem pendentes, conforme [matriz de entregas](AMPLIACAO-15.md). A preparação individual para entrevistas permanece fora deste repositório público.

@@ -26,3 +26,9 @@ Exemplo padrão: 2 OK, 1 duplicado, 1 conflito, 1 revisão e 1 inválido. Três 
 Não lê XLSX, macros, imagens ou formatos proprietários. Não é deduplicação aproximada de pessoas nem validação contábil. Nome em title case pode alterar siglas; confira a trilha. Os dados ficam no servidor local e no navegador, sem integração externa.
 
 [Relatório técnico e didático](docs/RELATORIO-TECNICO-DIDATICO.md) · [Amostra sintética](sample.csv). Aplicação local; sem deploy público.
+
+## Captura real
+
+![Linha clara em execução local](../../docs/images/sheet-cleaner.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

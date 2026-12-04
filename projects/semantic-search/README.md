@@ -20,3 +20,9 @@ Python 3.12, NumPy 2.5.3; porta opcional `PORT`. Oito documentos autorais de dem
 Experimente **resgatar excluídos**: a busca lexical encontra o glossário; a LSA também recupera os trechos de backup, que não contêm essas duas palavras. O glossário aproxima os vocabulários na coleção. A LSA pode igualmente trazer trechos pouco pertinentes: similaridade não é garantia de relevância. Nas seis consultas didáticas fixas de `evaluation.json`, ambos os métodos acertaram o documento esperado em primeiro lugar em 4/6 casos; não houve ganho de top-1.
 
 Dois testes aprovados. No navegador, foram verificados comparação, ausência de termos, importação, nova busca e reconstrução. Persistência do texto importado conferida no arquivo local. Captura visual inspecionada, screenshot exportado ainda pendente. Sem Android físico ou demo online. [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md).
+
+## Captura real
+
+![Entre documentos em execução local](../../docs/images/semantic.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

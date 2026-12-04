@@ -21,3 +21,9 @@ Resultado da primeira execução: uma nota importada de R$ 123,45, uma duplicada
 Escopo: subconjunto estrutural de XML com namespace NFe e `tpAmb=2`; não valida assinatura, XSD, autorização SEFAZ, chave fiscal ou tributos. Nome de anexo nunca vira caminho de extração. DTD/entidades externas são rejeitadas; tamanho de e-mail/XML é limitado. Notas com a mesma chave e dados divergentes exigem revisão: o original é preservado. Não há acesso à caixa real nem leitura de PDF/OCR. Exportações são retratos do histórico acumulado; não atualização automática de uma planilha em nuvem.
 
 [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md) · [Parser MIME Python](https://docs.python.org/3.12/library/email.parser.html) · [Segurança XML](https://docs.python.org/3.12/library/xml.html#xml-vulnerabilities) · [defusedxml](https://pypi.org/project/defusedxml/).
+
+## Captura real
+
+![Notas em ordem em execução local](../../docs/images/invoice.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

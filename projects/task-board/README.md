@@ -24,3 +24,9 @@ Dois testes automatizados de topo verificam CRUD sem mutar entrada, colunas inv�
 É um quadro pessoal, não colaborativo. Eventos storage atualizam outras abas, mas não há transação entre abas nem resolução completa de edições simultâneas; use uma aba de edição. Limite de 500 tarefas. Limpar dados do navegador apaga o quadro. localStorage não é cofre; não use informações sensíveis. Falhas de leitura preservam o original e bloqueiam edição, sem substituição automática por quadro vazio.
 
 [Relatório técnico e didático](docs/RELATORIO-TECNICO-DIDATICO.md) · [Dados fictícios](public/sample.json). Aplicação validada localmente; não há demonstração online implantada nesta entrega.
+
+## Captura real
+
+![Passo a passo em execução local](../../docs/images/task-board.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

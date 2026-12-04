@@ -18,3 +18,9 @@ O corpus incluído é **autoral e sintético**, com 54 frases de treino e 24 de 
 Dois testes automatizados aprovados; lote das três classes, entrada individual sem vocabulário conhecido, entrada vazia e painel de erros verificados no navegador em 04/12/2026. Escores não são probabilidades calibradas. Sem palavras conhecidas, o empate é exibido como neutro com aviso explícito de falta de evidência. Não use o resultado sem revisão humana.
 
 [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md) · [Fundamentos de Naive Bayes](https://scikit-learn.org/stable/modules/naive_bayes.html). A documentação da biblioteca é referência conceitual; o projeto não depende de scikit-learn. Não há demonstração online publicada nem validação em Android físico. Captura visual inspecionada, arquivo de screenshot ainda pendente.
+
+## Captura real
+
+![Entre linhas em execução local](../../docs/images/reviews.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

@@ -35,6 +35,8 @@ jobs:
       - name: PWA cache policy
         working-directory: projects/pwa
         run: node --test tests/test-sw.cjs
+      - name: Mobile persistence, synchronization and conflicts
+        run: node --test projects/habits/test/*.test.js projects/walks/test/*.test.js projects/shared-shopping/test/*.test.js
   python:
     runs-on: ubuntu-latest
     steps:

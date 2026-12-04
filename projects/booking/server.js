@@ -138,6 +138,7 @@ export async function createApp({dbPath = process.env.DB_PATH || resolve(here,'d
       else if (path === '/pousada/admin' || path === '/pousada/admin.html') file=resolve(here,'public/admin.html');
       else if (/^\/assets\/[a-z0-9-]+\.(css|js|svg)$/.test(path)) file=resolve(here,'public',path.slice(1));
       else if (/^\/capturas\/[a-z0-9-]+\.jpg$/.test(path)) file=resolve(root,'materiais/capturas',path.split('/').pop());
+      else if (/^\/docs\/images\/[a-z0-9-]+\.jpg$/.test(path)) file=resolve(root,'docs/images',path.split('/').pop());
       else if (['/videos/entre-folhas-english.mp4','/videos/entre-folhas-ponteiro-windows.mp4'].includes(path)) file=resolve(root,'materiais',path.slice(1));
       else fail('Página não encontrada.',404);
       const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.svg':'image/svg+xml','.jpg':'image/jpeg','.mp4':'video/mp4'};

@@ -80,3 +80,9 @@ O teste HTTP cria seu próprio banco temporário e cobre duas requisições simu
 ## Limites
 
 Não inclui pagamento, envio de e-mail externo, integração com canais de reserva, múltiplos administradores, recuperação de senha ou operação de alta disponibilidade. Sessões administrativas ficam em memória; as sessões de clientes da agenda persistem no SQLite e expiram em quatro horas. O projeto não foi qualificado para produção pública. Os vídeos do projeto original não integram esta distribuição; veja o [portfólio público com apresentação](https://www.freelancer.com/portfolio-items/13646954-guesthouse-booking-website-and-admin).
+
+## Captura real
+
+![Agenda de visitas do Entre Folhas em execução local](../../docs/images/agenda.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).

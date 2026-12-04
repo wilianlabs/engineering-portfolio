@@ -24,3 +24,9 @@ Para validar a integração depois de configurar uma conta de teste:
 `BASE_URL` precisa ser a origem localhost da porta configurada. `DB_PATH` define o banco local. Cookie HttpOnly/SameSite=Strict identifica o visitante por sete dias; perder o cookie impede consultar seus pedidos. Trata-se de identidade anônima de demonstração, não uma conta de usuário. A aba conserva a tentativa em sessionStorage; abrir nova sessão de navegador inicia outra tentativa. Não apague tentativas para contornar falhas: investigue pedidos existentes antes de repetir.
 
 Eventos tratados: `checkout.session.completed`, `checkout.session.async_payment_succeeded`, `checkout.session.async_payment_failed`, `checkout.session.expired`. O segredo deve corresponder ao destino/CLI usados e ao ambiente de teste. Não há reembolso, assinatura, estoque, recuperação de conta ou reconciliação automática. [Relatório didático](docs/RELATORIO-TECNICO-DIDATICO.md).
+
+## Captura real
+
+![Oficina — laboratório de Checkout em execução local](../../docs/images/checkout.jpg)
+
+Captura desktop com dados de demonstração. [Contexto das imagens](../../docs/images/README.md).
