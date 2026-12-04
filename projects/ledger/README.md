@@ -2,6 +2,8 @@
 
 **Extração demonstrativa do núcleo contábil**, independente da aplicação operacional. Python, SQLAlchemy, Alembic, SQL e SQLite. Somente dados fictícios. Não inclui a interface React ou API FastAPI da aplicação de origem.
 
+Extensão de processos: [triagem tabular e revisão humana](process-automation). Contém fluxos AS-IS/TO-BE, critérios de aceite, lote fictício, regras JavaScript testadas e adaptador de demonstração para Google Apps Script. A integração Google Sheets ainda requer validação na plataforma; não é implantação concluída.
+
 ## Problema
 
 Importar o mesmo arquivo duas vezes, somar dinheiro com ponto flutuante ou contar pagamento de cartão como nova despesa altera indicadores de negócio. Este módulo trata esses riscos antes da visualização dos dados.

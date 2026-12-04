@@ -125,6 +125,7 @@ export async function createApp({dbPath = resolve(here,'data/reservas.sqlite'), 
       if (path === '/' || path === '/portfolio/' || path === '/portfolio/index.html') file=resolve(root,'portfolio/index.html');
       else if (path === '/portfolio/caso-pousada.html') file=resolve(root,'portfolio/caso-pousada.html');
       else if (path === '/pousada/' || path === '/pousada/index.html') file=resolve(here,'public/index.html');
+      else if (path === '/pousada/react') file=resolve(here,'public/react.html');
       else if (path === '/pousada/admin' || path === '/pousada/admin.html') file=resolve(here,'public/admin.html');
       else if (/^\/assets\/[a-z0-9-]+\.(css|js|svg)$/.test(path)) file=resolve(here,'public',path.slice(1));
       else if (/^\/capturas\/[a-z0-9-]+\.jpg$/.test(path)) file=resolve(root,'materiais/capturas',path.split('/').pop());

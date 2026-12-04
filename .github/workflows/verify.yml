@@ -14,7 +14,13 @@ jobs:
           node-version: '24'
       - name: Booking HTTP and persistence
         working-directory: projects/booking
-        run: npm test
+        run: |
+          npm ci
+          npm run build
+          npm test
+      - name: Spreadsheet preparation rules
+        working-directory: projects/ledger/process-automation
+        run: node --test test-triage.cjs
       - name: PWA cache policy
         working-directory: projects/pwa
         run: node --test tests/test-sw.cjs

@@ -1,6 +1,24 @@
 # Entre Folhas · Reservas com consistência transacional
 
-**Uma experiência de reserva completa para uma pousada fictícia.** JavaScript, Node.js HTTP, SQLite e HTML/CSS responsivo. Sem dependências externas em runtime.
+**Uma experiência de reserva completa para uma pousada fictícia.** React, JavaScript, Node.js HTTP, SQLite e HTML/CSS responsivo. Backend baseado nas bibliotecas do Node; interface React empacotada localmente.
+
+## Interface React
+
+Uma interface alternativa em React utiliza a mesma API em `/pousada/react`. Inclui busca por datas/hóspedes, seleção de acomodação, envio e protocolo pendente. Exibe erros do servidor, descarta respostas de consultas obsoletas e solicita nova busca quando o servidor retorna conflito 409. O preço enviado pelo navegador não participa do cálculo do servidor.
+
+```sh
+npm ci
+npm run build
+npm test
+npm start
+# Abra http://localhost:3000/pousada/react
+```
+
+React e React DOM são empacotados localmente com esbuild; a página não depende de CDN. O backend continua usando Node HTTP e SQLite, sem Express. O bundle gerado não é versionado: o build é parte da instalação e da CI. O fluxo administrativo original permanece em `/pousada/admin`.
+
+Código: `react/main.jsx` contém estados e componentes; `react/api.js` centraliza o contrato HTTP; `build.mjs` gera o bundle; `public/react.html` e `public/assets/react.css` entregam a página. `test/react-api.test.js` executa o cliente HTTP contra um servidor real em memória, incluindo sucesso, recusa por conflito e disponibilidade atualizada. Não é teste automatizado de cliques no navegador.
+
+Não há React no backend, JWT/OAuth, MySQL, implantação cloud ou demonstração de escala distribuída. O frontend bloqueia reenvio enquanto aguarda resposta, mas não garante idempotência de rede: se a conexão cair depois da gravação, orienta a conferir a administração antes de reenviar. Os dados devem ser fictícios.
 
 ![Página inicial](../../docs/images/booking.jpg)
 

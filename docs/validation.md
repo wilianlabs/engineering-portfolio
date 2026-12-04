@@ -1,5 +1,16 @@
 # Validação da distribuição pública
 
+## Atualização de 04/12/2026
+
+- Build React concluído com React/React DOM 19.3.1 e esbuild 0.28.2, versões fixadas no lockfile.
+- Reservas: 3 testes de topo aprovados, incluindo cliente HTTP da interface contra servidor real em memória; sucesso, conflito 409 e atualização de disponibilidade.
+- Triagem tabular: 4 testes aprovados para valores, duplicidades, conflitos, entradas inválidas e repetibilidade; proteção contra interpretação de fórmulas na saída da planilha.
+- Navegador: consulta de 2 noites, seleção, envio com dados fictícios, protocolo pendente de R$ 560 e nova consulta mostrando o quarto indisponível. Alteração de datas invalida os resultados anteriores; saída anterior à entrada foi bloqueada pelo formulário.
+- Não foi executada autorização/integração no Google Sheets. O adaptador Apps Script é código demonstrativo com regras locais testadas.
+- Os testes de Python/PWA abaixo são resultados históricos; a CI deste commit executa também essas suítes. Testes locais de build/loopback exigiram execução fora do sandbox.
+
+O teste automatizado do cliente HTTP não é um teste E2E de React; a interação React foi conferida separadamente no navegador.
+
 Data: **02/12/2026**. Execução local em Windows, Node.js 24.18.0 e Python 3.12.
 
 | Componente | Comando, dentro da pasta | Resultado |

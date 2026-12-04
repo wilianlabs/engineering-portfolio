@@ -12,3 +12,4 @@ test-db-*/
 data/
 *.log
 .DS_Store
+projects/booking/public/assets/booking-react.js

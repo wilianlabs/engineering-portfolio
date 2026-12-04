@@ -10,7 +10,7 @@ Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóst
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
-| [Entre Folhas — reservas full stack](projects/booking) | Impedir duas reservas para o mesmo quarto e período | API HTTP, transação SQLite, teste de concorrência, interface responsiva |
+| [Entre Folhas — reservas full stack](projects/booking) | Impedir duas reservas para o mesmo quarto e período | React, API HTTP, transação SQLite e teste de concorrência |
 | [Barbosa Capital — núcleo financeiro](projects/ledger) | Preservar valores e histórico ao importar e conciliar dados | Python, SQL, centavos inteiros, idempotência, CSV/OFX, 31 testes |
 | [Oficora — política de cache PWA](projects/pwa) | Oferecer instalação e recuperação offline sem armazenar conteúdo privado | Service worker real, cache restrito, 10 testes isolados |
 
@@ -22,6 +22,7 @@ Sou estudante de Engenharia de Computação e trago uma trajetória em diagnóst
 - **Dados / automação:** importação estruturada, revisão de duplicidades, conciliação e demonstração financeira com dados inteiramente fictícios.
 - **QA:** testes que verificam conflitos, persistência, integridade, acesso não autenticado e comportamento offline. [Mapa de riscos e testes](docs/quality.md).
 - **Engenharia:** [decisões e alternativas](docs/decisions.md), limites conhecidos e comandos para reproduzir cada entrega.
+- **Processos:** [triagem de dados](projects/ledger/process-automation), fluxos AS-IS/TO-BE, critérios de aceite e regras JavaScript para revisão humana; adaptador Apps Script ainda não validado na plataforma.
 
 ## Executar
 
@@ -30,9 +31,11 @@ Requisitos: Node.js 24.18+ da linha 24; Python 3.12 para o núcleo financeiro.
 ```sh
 # Reservas: testes e aplicação local
 cd projects/booking
+npm ci
+npm run build
 npm test
 npm start
-# Abra http://localhost:3000/pousada/
+# Abra http://localhost:3000/pousada/ ou /pousada/react
 ```
 
 ```sh
