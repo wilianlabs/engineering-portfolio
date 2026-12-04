@@ -61,6 +61,11 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python -m unittest -v
+      - name: Car price split and regression validation
+        working-directory: projects/car-estimator
+        run: |
+          python -m pip install -r requirements.txt
+          python -m unittest -v
       - name: Financial integrity
         working-directory: projects/ledger
         run: python -m pytest -q

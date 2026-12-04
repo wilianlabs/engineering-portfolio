@@ -1,0 +1,977 @@
+id,year,manufacturer,model,condition,fuel,transmission,type,drive,price
+c0,2020,subaru,brz limited coupe 2d,good,gas,other,coupe,rwd,30590
+c1,2013,ram,2500,good,gas,automatic,pickup,4wd,17500
+c2,2010,honda,accord,excellent,gas,automatic,sedan,fwd,7800
+c3,2016,toyota,tundra double cab sr,good,gas,other,pickup,4wd,37990
+c4,2010,toyota,sequoia sr5 platinum,excellent,gas,automatic,SUV,4wd,2500
+c5,2012,ford,focus se,like new,gas,automatic,sedan,fwd,5975
+c6,2016,kia,forte koup sx coupe 2d,good,gas,other,coupe,fwd,15590
+c7,2006,honda,civic,like new,gas,manual,coupe,fwd,6999
+c8,2012,chevrolet,sonic,excellent,gas,manual,hatchback,fwd,4500
+c9,2019,volkswagen,jetta 1.4t s sedan 4d,good,gas,other,sedan,fwd,18990
+c10,2015,ford,mustang roush rs3,like new,gas,manual,coupe,rwd,47000
+c11,2013,lincoln,mkz sedan 4d,good,gas,automatic,sedan,fwd,17990
+c12,2013,chevrolet,express heavy duty,excellent,gas,automatic,SUV,rwd,8000
+c13,2020,chevrolet,spark activ hatchback,good,gas,other,hatchback,fwd,18990
+c14,2019,cadillac,escalade esv,excellent,gas,automatic,SUV,4wd,62521
+c15,2017,ford,f150 super crew xlt,excellent,gas,automatic,pickup,4wd,35900
+c16,2019,chevrolet,trax lt sport utility,good,other,other,hatchback,fwd,19590
+c17,2012,lexus,is350c,excellent,gas,automatic,convertible,rwd,26000
+c18,2011,ford,fusion hybrid,excellent,hybrid,automatic,sedan,fwd,5875
+c19,2014,dodge,grand caravan,good,gas,automatic,mini-van,fwd,7999
+c20,2017,dodge,charger scat pack daytona,excellent,gas,automatic,sedan,rwd,27998
+c21,2018,ford,focus se sedan 4d,good,other,automatic,sedan,fwd,15590
+c22,2018,mitsubishi,outlander phev gt,good,other,other,other,4wd,23590
+c23,2018,ford,transit connect van,good,gas,automatic,van,fwd,20900
+c24,2006,gmc,sierra 2500hd,good,gas,automatic,truck,rwd,11900
+c25,2009,honda,accord lx,excellent,gas,automatic,sedan,fwd,3900
+c26,2012,gmc,sierra 2500hd,excellent,diesel,automatic,truck,4wd,35900
+c27,2019,chevrolet,silverado 1500,like new,gas,automatic,pickup,4wd,52000
+c28,2012,chevrolet,traverse,excellent,gas,automatic,SUV,fwd,10599
+c29,2007,ford,f-650 dump,like new,diesel,automatic,truck,rwd,39500
+c30,2015,nissan,sentra,like new,gas,automatic,sedan,fwd,7500
+c31,2016,dodge,charger sxt sedan 4d,good,gas,other,sedan,rwd,20990
+c32,2017,honda,civic,excellent,gas,automatic,sedan,fwd,17900
+c33,2017,subaru,outback limited awd,like new,gas,automatic,wagon,4wd,21900
+c34,2016,ram,1500,excellent,gas,automatic,pickup,4wd,31995
+c35,2013,ford,taurus,excellent,gas,automatic,sedan,4wd,7500
+c36,2013,chevrolet,equinox,excellent,gas,automatic,SUV,4wd,2500
+c37,1957,chevrolet,belair 1957,new,gas,automatic,coupe,rwd,65000
+c38,2009,nissan,altima,fair,gas,automatic,other,fwd,6249
+c39,2012,bmw,740i,excellent,gas,automatic,sedan,rwd,13900
+c40,2019,hyundai,elantra,good,gas,automatic,sedan,fwd,13990
+c41,2014,volkswagen,tiguan,excellent,gas,automatic,SUV,fwd,8500
+c42,2016,kia,sportage lx awd,excellent,gas,automatic,SUV,4wd,14200
+c43,2017,gmc,savana commercial cutaway,good,gas,automatic,truck,rwd,24990
+c44,2008,toyota,corolla,excellent,gas,automatic,sedan,fwd,6998
+c45,2008,volvo,c70 convertible,like new,gas,automatic,convertible,fwd,6400
+c46,2005,subaru,legacy,good,gas,manual,sedan,4wd,5000
+c47,2006,ford,f-350 super duty,excellent,diesel,automatic,pickup,4wd,21988
+c48,2005,subaru,baja,fair,gas,manual,truck,4wd,6500
+c49,2002,chrysler,concorde limited,excellent,gas,automatic,sedan,fwd,4000
+c50,2019,honda,civic,like new,gas,automatic,hatchback,fwd,23501
+c51,2011,chevrolet,suburban ltz,excellent,gas,automatic,SUV,4wd,19800
+c52,2017,mitsubishi,outlander se sport,good,other,other,SUV,4wd,19590
+c53,2013,hyundai,equus signature sedan 4d,good,gas,other,sedan,rwd,20990
+c54,2015,ford,transit,good,gas,automatic,van,rwd,23995
+c55,2014,ford,focus electric hatchback 4d,good,electric,other,hatchback,fwd,11990
+c56,2013,subaru,xv crosstrek 2.0i premium,excellent,gas,automatic,wagon,4wd,9999
+c57,2007,jeep,grand cherokee,excellent,gas,automatic,SUV,rwd,6925
+c58,1997,ford,f-150,good,gas,automatic,truck,4wd,6995
+c59,2019,chevrolet,silverado,like new,gas,automatic,truck,4wd,55000
+c60,2004,chevrolet,silverado 1500,good,gas,automatic,truck,4wd,6990
+c61,2011,chevrolet,silverado 2500,excellent,gas,automatic,truck,4wd,21995
+c62,2013,ford,c-max hybrid sel wagon 4d,good,other,other,wagon,fwd,14990
+c63,2014,volkswagen,passat,good,gas,automatic,sedan,4wd,10995
+c64,2019,ford,transit 250 cargo van,like new,gas,automatic,van,rwd,30995
+c65,2018,gmc,sierra 1500 double cab slt,good,gas,automatic,pickup,4wd,39990
+c66,1995,ford,taurus gl,excellent,gas,automatic,sedan,fwd,3500
+c67,2016,toyota,tacoma,excellent,gas,automatic,pickup,4wd,29995
+c68,2021,toyota,supra a91,like new,gas,automatic,coupe,rwd,61999
+c69,2016,chevrolet,silverado,excellent,gas,automatic,truck,4wd,33950
+c70,2016,kia,soul wagon 4d,good,gas,other,wagon,fwd,15590
+c71,2017,dodge,grand caravan,excellent,gas,automatic,mini-van,fwd,10499
+c72,2014,chevrolet,sonic,excellent,gas,automatic,hatchback,fwd,5896
+c73,2017,gmc,savana 2500,like new,gas,automatic,van,rwd,23500
+c74,2010,lexus,gs 350,like new,gas,automatic,sedan,rwd,12788
+c75,2008,honda,ridgeline 4x4 rtl! local a,excellent,gas,automatic,pickup,4wd,14950
+c76,2018,ford,f150 supercrew stx,like new,gas,automatic,truck,4wd,43995
+c77,2013,ford,focus,excellent,gas,automatic,hatchback,fwd,7950
+c78,1997,ford,f-150,good,gas,automatic,pickup,4wd,1000
+c79,2006,saturn,ion,excellent,gas,automatic,sedan,fwd,2500
+c80,2012,volkswagen,cc,excellent,gas,automatic,sedan,fwd,8900
+c81,2016,ram,1500,good,gas,automatic,truck,4wd,28995
+c82,2015,ram,1500 4x4,like new,gas,automatic,truck,4wd,23995
+c83,2004,chevrolet,silverado,fair,gas,manual,pickup,4wd,4250
+c84,2013,ford,edge limited sel,excellent,gas,automatic,SUV,fwd,7495
+c85,2017,fiat,124 spider classica,good,gas,other,other,rwd,24990
+c86,2018,toyota,4runner limited sport,good,gas,other,other,4wd,39590
+c87,2008,bmw,3-series,excellent,gas,automatic,sedan,rwd,4995
+c88,2017,toyota,camry,excellent,gas,automatic,sedan,fwd,500
+c89,2007,ford,ranger,excellent,gas,automatic,pickup,rwd,4900
+c90,2007,chevrolet,tahoe ltz,good,gas,automatic,SUV,4wd,10995
+c91,2020,kia,soul s wagon 4d,good,gas,other,wagon,fwd,16590
+c92,2017,lexus,es,excellent,gas,automatic,sedan,fwd,28250
+c93,2013,mercedes-benz,cls-class cls 550,good,gas,other,coupe,rwd,28990
+c94,2018,lexus,nx 300 sport utility 4d,good,gas,other,hatchback,fwd,31590
+c95,2002,chevrolet,camaro,good,gas,manual,coupe,rwd,22995
+c96,2002,hyundai,santa fe,good,gas,automatic,SUV,fwd,1200
+c97,2017,mazda,cx-5,good,gas,automatic,SUV,fwd,18998
+c98,2001,ford,windstar van,good,gas,automatic,mini-van,fwd,1700
+c99,2018,kia,sorento lx sport utility 4d,good,gas,automatic,SUV,fwd,18990
+c100,2001,pontiac,firebird,fair,gas,automatic,convertible,rwd,2500
+c101,2015,volkswagen,beetle 1.8t fleet,good,gas,other,hatchback,fwd,16590
+c102,2008,ford,explorer sport trac,excellent,gas,automatic,pickup,4wd,11900
+c103,2016,nissan,versa,excellent,gas,automatic,sedan,fwd,8999
+c104,2017,nissan,nv200,excellent,gas,automatic,mini-van,fwd,9800
+c105,2011,audi,s5,excellent,gas,automatic,coupe,4wd,13500
+c106,2002,lexus,sc430,like new,gas,automatic,convertible,rwd,26995
+c107,2007,ford,explorer,good,gas,automatic,truck,4wd,3700
+c108,2008,ford,super duty f-350 20k m/flat bed reg cab/,good,gas,automatic,pickup,rwd,26995
+c109,2018,acura,rdx technology pkg sport,good,gas,other,other,fwd,25990
+c110,2018,gmc,sierra 1500 double cab sle,good,gas,other,pickup,4wd,33990
+c111,2007,ford,escape xlt,excellent,gas,automatic,SUV,fwd,3999
+c112,2017,chevrolet,colorado crew cab zr2,good,other,other,pickup,4wd,37590
+c113,2020,toyota,corolla hatchback xse 4d,good,gas,other,hatchback,fwd,23990
+c114,2016,volkswagen,beetle 1.8t s,good,gas,automatic,hatchback,fwd,17590
+c115,2012,ford,transit connect wagon,excellent,gas,automatic,mini-van,fwd,12999
+c116,2011,jeep,wrangler,excellent,gas,other,SUV,4wd,18995
+c117,2008,ford,edge sel,excellent,gas,automatic,SUV,4wd,5500
+c118,2014,toyota,rav4,excellent,gas,automatic,SUV,4wd,14995
+c119,2010,hyundai,elantra,excellent,gas,automatic,sedan,fwd,3995
+c120,1963,chevrolet,nova ss,like new,gas,automatic,coupe,rwd,32000
+c121,2019,ford,transit,like new,gas,automatic,van,rwd,31900
+c122,2017,bmw,3-series,good,gas,automatic,sedan,rwd,21995
+c123,2003,dodge,grand caravan wheelchair,excellent,gas,automatic,mini-van,rwd,12000
+c124,2005,toyota,corolla,excellent,gas,automatic,sedan,fwd,3200
+c125,2007,ram,1500,good,gas,automatic,truck,rwd,6790
+c126,2020,chevrolet,malibu,excellent,gas,automatic,sedan,fwd,18900
+c127,2012,lexus,ct 200h premium hatchback,good,hybrid,other,hatchback,fwd,16990
+c128,2002,ford,pickup,good,diesel,automatic,pickup,4wd,19999
+c129,2017,nissan,titan xd single cab sv,good,gas,other,pickup,4wd,26590
+c130,2001,mitsubishi,montero sport,excellent,gas,automatic,SUV,4wd,2995
+c131,2020,chevrolet,trax ls,excellent,gas,automatic,SUV,fwd,14990
+c132,2015,acura,ilx sedan 4d,excellent,gas,automatic,sedan,fwd,13500
+c133,2012,nissan,titan,good,gas,automatic,truck,4wd,16880
+c134,2005,chevrolet,suburban,good,gas,automatic,SUV,rwd,6300
+c135,2019,chevrolet,silverado 1500 ld,good,gas,other,pickup,4wd,36990
+c136,2015,hyundai,elantra,good,gas,automatic,sedan,fwd,8000
+c137,2014,ford,focus,excellent,gas,automatic,sedan,fwd,7500
+c138,2003,mazda,protege5,good,gas,manual,wagon,fwd,4300
+c139,2008,nissan,xterra,good,gas,automatic,SUV,4wd,6990
+c140,2017,honda,civic lx,like new,gas,automatic,truck,rwd,4950
+c141,2012,bmw,128i convertible,excellent,gas,automatic,convertible,rwd,11500
+c142,2016,hyundai,genesis 3.8 sedan 4d,good,gas,automatic,sedan,rwd,21590
+c143,1966,chevrolet,chevelle convertible,excellent,gas,automatic,convertible,rwd,75000
+c144,2016,honda,accord sedan ex-l,good,other,automatic,sedan,fwd,19921
+c145,2018,tesla,model s,excellent,gas,automatic,hatchback,4wd,52997
+c146,2017,ford,explorer,excellent,gas,automatic,SUV,fwd,25290
+c147,2016,chevrolet,cruze limited 1lt,good,gas,automatic,sedan,fwd,15590
+c148,2016,chevrolet,tahoe ltz,excellent,gas,automatic,SUV,4wd,41999
+c149,2014,toyota,tacoma double cab pickup,good,gas,other,pickup,4wd,34990
+c152,2013,nissan,altima,like new,gas,automatic,sedan,fwd,6750
+c153,2008,chevrolet,silverado,good,gas,automatic,pickup,4wd,4900
+c154,2017,jeep,wrangler unlimited rubicon,good,gas,other,other,4wd,38990
+c155,2009,jeep,patriot,good,gas,automatic,SUV,rwd,5500
+c156,2015,chevrolet,silverado 1500,excellent,gas,automatic,pickup,4wd,19999
+c157,2016,dodge,challenger,like new,gas,automatic,coupe,rwd,22988
+c158,1999,honda,odyssey,fair,gas,automatic,mini-van,fwd,1650
+c159,2012,ram,3500,excellent,diesel,automatic,truck,4wd,34900
+c160,2007,mercedes-benz,c-class,excellent,gas,automatic,sedan,rwd,6000
+c161,2013,ford,f-150,good,gas,automatic,truck,rwd,13995
+c162,2011,toyota,tundra,good,gas,automatic,truck,4wd,25000
+c163,2011,toyota,camry,excellent,gas,automatic,sedan,fwd,6990
+c164,2016,honda,accord,excellent,gas,automatic,sedan,fwd,16900
+c165,2005,mercedes-benz,sl-class,like new,gas,automatic,convertible,rwd,21000
+c166,2019,toyota,tacoma trd pro,excellent,gas,automatic,truck,4wd,49000
+c167,1975,ford,f350,good,gas,manual,pickup,rwd,15000
+c168,2013,honda,civic,like new,gas,automatic,sedan,fwd,15000
+c169,2015,hyundai,sonata hybrid limited,excellent,hybrid,automatic,sedan,fwd,11493
+c170,2019,chevrolet,2500 lt 4x4 dmax,excellent,diesel,automatic,pickup,4wd,53900
+c171,2003,buick,lesabre custom,good,gas,automatic,sedan,fwd,4750
+c172,2016,jeep,wrangler rubicon sport,good,gas,other,other,4wd,32990
+c173,1980,jeep,cj7,excellent,gas,automatic,truck,4wd,16000
+c174,2018,toyota,prius prime,excellent,hybrid,automatic,hatchback,fwd,18900
+c175,2014,bmw,2 series 228i coupe 2d,good,gas,other,coupe,rwd,18590
+c176,2019,nissan,nv2500,excellent,gas,automatic,van,rwd,22900
+c177,2009,chevrolet,cobalt,good,gas,manual,sedan,fwd,2400
+c178,2017,hyundai,accent value edition,good,gas,automatic,sedan,fwd,9988
+c179,2014,ford,f150 lariat 4x4,excellent,gas,automatic,pickup,4wd,19995
+c180,2005,gmc,yukon denali,good,gas,automatic,SUV,4wd,5500
+c181,2005,nissan,pathfinder,good,gas,automatic,SUV,fwd,4800
+c182,2013,kia,soul,excellent,gas,automatic,SUV,fwd,9995
+c183,2018,chevrolet,silverado 2500 hd ltz,like new,diesel,automatic,truck,4wd,48900
+c184,2015,honda,accord lx,good,gas,automatic,sedan,fwd,12999
+c185,2020,buick,encore gx select sport,good,gas,automatic,SUV,fwd,25590
+c186,2014,acura,mdx,excellent,gas,automatic,SUV,4wd,17495
+c187,2009,dodge,grand caravan,excellent,gas,automatic,mini-van,fwd,3950
+c188,2018,mazda,mx-5 miata grand touring,good,gas,other,other,rwd,25990
+c189,2010,toyota,yaris,good,gas,automatic,coupe,fwd,3500
+c190,2007,chrysler,town and country,good,gas,automatic,mini-van,fwd,1800
+c191,2007,mercedes-benz,ml320 cdi,excellent,diesel,automatic,SUV,4wd,8500
+c192,2018,ford,f150 supercrew cab xlt,good,gas,automatic,pickup,4wd,38990
+c193,2010,ford,taurus sho awd,excellent,gas,automatic,sedan,4wd,5950
+c194,2014,jeep,wrangler unlimited sport,like new,gas,automatic,offroad,4wd,24995
+c195,2018,mitsubishi,outlander se,good,gas,automatic,SUV,fwd,3400
+c196,2014,ford,mustang,good,gas,automatic,convertible,rwd,17885
+c197,2004,mercury,sable,good,gas,automatic,sedan,fwd,2950
+c198,2018,bmw,4 series 430i convertible 2d,good,gas,other,other,rwd,34990
+c199,2011,bmw,328i m3 coupe,excellent,gas,automatic,coupe,rwd,12498
+c200,2003,chevrolet,corvette z06,excellent,gas,manual,coupe,rwd,26990
+c201,2017,toyota,corolla im hatchback 4d,good,gas,other,hatchback,fwd,16590
+c202,2001,ford,windstar van,fair,gas,automatic,van,fwd,2400
+c203,2012,acura,tl,good,gas,automatic,sedan,fwd,12900
+c204,2002,ford,thunderbird convertible,like new,gas,automatic,convertible,rwd,20000
+c205,2017,ford,mustang gt coupe 2d,good,gas,other,coupe,rwd,33990
+c206,2019,acura,ilx premium pkg sedan 4d,good,gas,other,sedan,fwd,23990
+c207,2013,volvo,s60 t5,excellent,gas,automatic,sedan,4wd,9350
+c208,2001,volvo,s40,good,gas,automatic,sedan,fwd,3200
+c209,2007,ford,f350 super duty,excellent,diesel,automatic,truck,4wd,18800
+c210,2011,jeep,compass sport,excellent,gas,automatic,SUV,fwd,5495
+c211,2020,kia,rio s,excellent,gas,automatic,sedan,fwd,20800
+c212,2007,chevrolet,cc4500,good,gas,automatic,truck,rwd,33990
+c213,2016,ram,promaster city cargo van,excellent,gas,automatic,van,fwd,21995
+c214,2013,rover,evoque,excellent,gas,automatic,hatchback,4wd,22800
+c215,2018,toyota,sienna xle minivan 4d,good,gas,other,van,fwd,32990
+c216,2016,kia,soul wagon 4d,good,gas,other,wagon,fwd,14990
+c217,2013,chevrolet,sonic lt,excellent,gas,manual,hatchback,fwd,5950
+c218,2007,jeep,patriot,excellent,gas,automatic,SUV,fwd,6995
+c219,2009,chevrolet,silverado 1500,good,gas,automatic,truck,rwd,7995
+c220,2011,ram,3500,good,gas,automatic,truck,rwd,21995
+c221,2007,toyota,camry,good,gas,automatic,sedan,fwd,2000
+c222,2012,toyota,tacoma double cab pickup,good,gas,other,pickup,4wd,29990
+c223,2015,bmw,z4 sdrive28i roadster 2d,good,gas,other,other,rwd,30590
+c224,2010,ford,explorer sport trac,good,gas,automatic,wagon,4wd,15995
+c225,2011,ford,flex,good,gas,automatic,SUV,fwd,8999
+c226,2019,ram,1500 crew cab,excellent,gas,automatic,truck,4wd,41900
+c227,2014,bmw,3 series,excellent,gas,automatic,sedan,rwd,16900
+c228,2012,toyota,camry,excellent,gas,automatic,sedan,fwd,9500
+c229,2017,buick,regal premium ii sedan 4d,good,gas,other,sedan,fwd,21590
+c230,2007,chevrolet,avalanche,good,gas,automatic,SUV,4wd,11990
+c231,2003,chevrolet,silverado 2500hd,good,gas,automatic,truck,4wd,5700
+c232,2006,chevrolet,hhr lt,excellent,gas,automatic,sedan,fwd,2695
+c233,2012,subaru,legacy,good,gas,automatic,sedan,4wd,5500
+c234,2006,chevrolet,silverado 1500 work tr,excellent,gas,automatic,pickup,4wd,7995
+c235,2016,mitsubishi,outlander,excellent,gas,automatic,SUV,fwd,13500
+c236,2009,ford,super duty f-350 srw,good,gas,automatic,truck,4wd,16996
+c237,2016,rover,discovery sport,excellent,gas,automatic,SUV,4wd,23900
+c238,2000,chevrolet,silverado 1500,good,gas,automatic,truck,rwd,3800
+c239,2017,ford,transit 250 cargo van,excellent,gas,automatic,van,rwd,26495
+c240,2017,jeep,wrangler unlimited sport,good,gas,other,other,4wd,32990
+c241,2010,subaru,impreza,good,gas,automatic,wagon,4wd,5900
+c242,2004,jaguar,xj,good,gas,automatic,other,rwd,4999
+c243,2008,chrysler,town and country,good,gas,automatic,van,fwd,4700
+c244,2018,hyundai,sonata sel sedan 4d,good,gas,other,sedan,fwd,18990
+c245,2007,pontiac,soltice,excellent,gas,automatic,convertible,fwd,6995
+c246,2013,bmw,328i sulev,like new,gas,automatic,sedan,rwd,17999
+c247,2006,lincoln,navigator,excellent,gas,automatic,SUV,rwd,6800
+c248,2002,mazda,tribute,good,gas,automatic,SUV,4wd,5990
+c249,2017,mazda,cx-3,like new,gas,automatic,SUV,4wd,19924
+c250,2014,honda,odyssey,excellent,gas,automatic,mini-van,fwd,14500
+c251,2005,gmc,sierra,good,gas,automatic,truck,4wd,15000
+c252,2011,chevrolet,silverado 1500,excellent,gas,automatic,pickup,4wd,18500
+c253,2012,chevrolet,tahoe lt 4wd,like new,gas,automatic,SUV,4wd,19000
+c254,2019,ford,f350 crew cab 4x4 flat bed,like new,gas,automatic,truck,4wd,56988
+c255,2008,chrysler,aspen,fair,gas,automatic,SUV,4wd,4000
+c256,2010,ford,explorer xlt,good,gas,automatic,SUV,4wd,7950
+c257,2010,honda,civic,good,gas,automatic,coupe,fwd,4500
+c260,2014,lexus,ls 460 sedan 4d,good,other,automatic,sedan,rwd,26990
+c261,2017,cadillac,xt5 luxury sport,good,other,other,SUV,fwd,27590
+c262,2005,infiniti,g35,good,gas,automatic,coupe,fwd,5500
+c263,2015,ford,f150 supercrew cab xlt,good,gas,other,pickup,4wd,32990
+c264,2017,mini,convertible cooper s,good,gas,automatic,other,fwd,24477
+c265,2015,subaru,impreza hatchback,excellent,gas,automatic,hatchback,4wd,9995
+c266,2004,honda,accord lx 4dr 5 speed,good,gas,manual,sedan,fwd,2650
+c267,2006,toyota,sequoia sr5,like new,gas,automatic,SUV,rwd,10491
+c268,2015,buick,enclave,excellent,gas,automatic,SUV,4wd,13200
+c269,2014,ford,mustang,good,gas,automatic,convertible,rwd,20499
+c270,2006,toyota,tacoma,excellent,gas,automatic,truck,rwd,12000
+c271,2017,hyundai,veloster,good,gas,automatic,coupe,fwd,9995
+c272,2009,bmw,328i xdrive luxury,excellent,gas,automatic,sedan,4wd,13900
+c273,2011,infiniti,ex,excellent,gas,automatic,SUV,4wd,13900
+c274,2018,toyota,corolla im hatchback 4d,good,gas,other,hatchback,fwd,16990
+c275,2012,chevrolet,corvette grand sport,good,gas,other,convertible,rwd,39590
+c276,2017,ford,f-150,excellent,gas,automatic,truck,4wd,36500
+c277,2014,toyota,prius c four hatchback 4d,good,other,other,hatchback,fwd,14590
+c278,2013,honda,crv ex-l,excellent,gas,automatic,SUV,fwd,12500
+c279,2016,dodge,grand caravan sxt,excellent,gas,automatic,mini-van,fwd,8500
+c280,2005,ford,five hundred,good,gas,automatic,sedan,fwd,2000
+c281,2006,chevrolet,uplander,excellent,gas,automatic,mini-van,fwd,5495
+c282,2010,ford,taurus,good,gas,automatic,sedan,fwd,7495
+c283,2018,ford,f-150 xlt,good,other,other,pickup,rwd,36500
+c284,2018,jeep,grand cherokee,excellent,gas,manual,SUV,4wd,30500
+c285,2005,acura,mdx,like new,gas,automatic,SUV,fwd,6000
+c286,2010,chevrolet,equinox lt,good,gas,automatic,SUV,4wd,5500
+c287,2014,ford,focus,good,gas,automatic,hatchback,fwd,5500
+c288,2016,chevrolet,silverado 1500,like new,gas,automatic,pickup,4wd,22995
+c289,2013,volkswagen,beetle tdi hatchback,good,other,other,hatchback,fwd,17990
+c290,2019,nissan,rogue,like new,gas,automatic,other,fwd,18500
+c291,2009,volkswagen,gti,fair,gas,manual,hatchback,fwd,3200
+c292,2007,jeep,liberty,excellent,gas,manual,SUV,4wd,3600
+c293,2015,nissan,altima sv,excellent,gas,automatic,sedan,fwd,12500
+c294,2005,lexus,es-339,good,gas,automatic,sedan,fwd,6400
+c295,2008,chevrolet,trailblazer,good,gas,automatic,SUV,4wd,5200
+c296,2020,chevrolet,trax ls sport utility,good,gas,other,hatchback,fwd,19990
+c297,2014,lincoln,mkz,excellent,gas,automatic,sedan,fwd,15000
+c298,2015,rover,range sport hse,good,gas,other,other,4wd,37590
+c300,2005,nissan,titan xe crew cab,good,gas,automatic,pickup,4wd,3000
+c301,1998,chevrolet,ck 2500,fair,gas,automatic,pickup,rwd,3500
+c302,2009,ram,1500 slt,like new,gas,automatic,truck,4wd,24999
+c303,2011,ford,mustang gt premium,good,gas,other,other,rwd,25990
+c304,2017,gmc,savana cargo van,good,other,automatic,van,rwd,26995
+c305,2012,toyota,fj cruiser sport utility,good,gas,other,other,4wd,33590
+c306,1999,jeep,wrangler sport,good,gas,automatic,offroad,4wd,3800
+c307,2016,ford,f150 super cab xl pickup 4d,good,gas,other,pickup,4wd,29990
+c308,2015,dodge,grand caravan se,excellent,gas,automatic,mini-van,fwd,7995
+c309,2017,ford,mustang v6 convertible 2d,good,gas,other,convertible,rwd,25590
+c310,2008,bmw,550i,like new,gas,automatic,sedan,rwd,2500
+c311,2004,toyota,4runner,good,gas,automatic,SUV,4wd,5500
+c312,2013,ford,escape sel 4x4,excellent,gas,automatic,SUV,4wd,9995
+c313,2007,ford,f-150,excellent,gas,automatic,other,4wd,10995
+c314,2011,volkswagen,gti,excellent,gas,manual,hatchback,fwd,13000
+c315,2017,subaru,wrx premium,excellent,gas,manual,sedan,4wd,25999
+c316,2010,mercedes-benz,benz glk 350,excellent,gas,automatic,SUV,4wd,9500
+c317,2003,pontiac,grand am,fair,gas,automatic,sedan,fwd,1400
+c318,2007,buick,rendezvous,good,gas,automatic,SUV,fwd,4700
+c319,2004,saturn,ion,good,gas,automatic,sedan,fwd,2500
+c320,2015,toyota,tacoma,fair,gas,manual,truck,rwd,13000
+c321,2009,audi,a4 convertible,good,gas,automatic,convertible,4wd,10000
+c322,2013,ford,f-150 xlt 4x4,excellent,gas,automatic,pickup,4wd,26500
+c323,2009,toyota,camry,like new,gas,automatic,sedan,rwd,8100
+c324,2011,ford,ranger xlt,like new,gas,automatic,truck,4wd,16781
+c325,2017,chevrolet,silverado 1500 double,good,gas,other,pickup,4wd,36590
+c326,2008,ford,crown victoria police,good,gas,automatic,sedan,rwd,6500
+c327,2018,dodge,journey se sport utility,good,gas,other,other,fwd,19590
+c328,2016,mazda,cx-5,good,gas,automatic,wagon,fwd,15900
+c329,2015,bmw,550i xdrive,good,gas,automatic,sedan,4wd,30000
+c330,2012,ford,fusion se,good,gas,automatic,sedan,fwd,5350
+c331,2015,jeep,wrangler sahara,excellent,gas,manual,SUV,4wd,29999
+c332,2013,nissan,quest sv,excellent,gas,automatic,mini-van,fwd,8450
+c333,2008,toyota,tundra crewmax,fair,gas,automatic,truck,4wd,19500
+c334,2020,infiniti,q50 3.0t sport sedan 4d,good,gas,other,sedan,rwd,32590
+c335,2004,chevrolet,corvette,excellent,gas,manual,convertible,rwd,22500
+c336,2012,volkswagen,tiguan sel,excellent,gas,automatic,SUV,4wd,9995
+c337,2018,lincoln,mkz premiere hybrid,good,gas,other,sedan,fwd,26590
+c338,2009,pontiac,g5 coupe,good,gas,automatic,coupe,fwd,3495
+c339,2009,volkswagen,beetle convertible,excellent,gas,automatic,convertible,fwd,6900
+c340,2008,volkswagen,jetta,good,gas,automatic,coupe,fwd,4200
+c341,2008,dodge,grand caravan,good,gas,automatic,mini-van,rwd,3900
+c342,2001,chevrolet,silverado,good,gas,automatic,truck,rwd,2800
+c343,2013,jeep,grand cherokee laredo,excellent,gas,automatic,SUV,4wd,12900
+c344,2011,mercedes-benz,sl-class sl 550,good,hybrid,automatic,convertible,rwd,30990
+c345,2016,chevrolet,express commercial cutaway,good,gas,automatic,truck,rwd,26990
+c346,2014,jaguar,f-type convertible 2d,good,gas,other,other,rwd,30990
+c347,2014,toyota,tundra,excellent,gas,automatic,pickup,rwd,25495
+c348,1969,chevrolet,chevelle,excellent,gas,automatic,coupe,rwd,39000
+c349,2006,mitsubishi,eclipse,fair,gas,automatic,coupe,4wd,1800
+c350,2019,honda,civic,excellent,gas,automatic,sedan,fwd,19240
+c351,2009,dodge,charger,good,gas,automatic,sedan,rwd,6495
+c352,2013,honda,cr-v,excellent,gas,automatic,SUV,fwd,14800
+c353,2019,jeep,cherokee altitude,excellent,gas,automatic,SUV,4wd,28775
+c354,2012,acura,mdx sport,excellent,gas,automatic,SUV,4wd,11950
+c355,1989,cadillac,seville,good,gas,automatic,coupe,rwd,2700
+c356,2007,bmw,3 series,good,gas,automatic,coupe,fwd,4995
+c357,2004,volkswagen,jettavolkswagen,excellent,diesel,manual,hatchback,fwd,4310
+c358,2015,chevrolet,impala,good,gas,automatic,sedan,fwd,16895
+c359,2013,volkswagen,passat,good,gas,automatic,sedan,fwd,10699
+c360,2016,chevrolet,camaro ss coupe 2d,good,gas,other,coupe,rwd,37990
+c361,2010,ford,escape xlt,good,gas,automatic,SUV,fwd,3495
+c362,2007,dodge,nitro slt,excellent,gas,automatic,SUV,4wd,5900
+c363,2014,chevrolet,cruze lt,excellent,gas,automatic,sedan,fwd,10495
+c364,2009,honda,pilot ex-l 4wd,good,gas,automatic,SUV,4wd,7977
+c365,2000,honda,accord,good,gas,manual,sedan,fwd,1800
+c366,2013,chevrolet,silverado 2500hd,good,gas,automatic,truck,4wd,21950
+c367,2014,ford,escape se,excellent,gas,automatic,sedan,4wd,9995
+c368,2013,subaru,wrx,excellent,gas,manual,coupe,4wd,24995
+c369,2008,audi,a5,excellent,gas,automatic,coupe,4wd,8995
+c370,2016,lincoln,navigator suv,excellent,gas,automatic,SUV,rwd,28700
+c371,2018,nissan,sentra,excellent,gas,automatic,sedan,fwd,17281
+c372,2013,nissan,sentra sv,excellent,gas,automatic,sedan,fwd,5200
+c373,2000,chrysler,sebring,excellent,gas,automatic,convertible,rwd,1300
+c374,2009,volvo,xc90,good,gas,automatic,SUV,rwd,6990
+c375,2006,toyota,sienna,excellent,gas,automatic,mini-van,fwd,5500
+c376,2017,nissan,titan sv 4x4,excellent,gas,manual,truck,4wd,33900
+c377,2007,chevrolet,corvette convertible,like new,gas,automatic,convertible,rwd,31900
+c378,2018,mercedes-benz,benz glc300-4matic,like new,gas,automatic,SUV,4wd,36500
+c379,2015,ford,f150,excellent,gas,automatic,pickup,4wd,17900
+c380,2003,gmc,sierra 2500hd,excellent,gas,automatic,pickup,4wd,22995
+c381,1999,gmc,sierra 1500,good,gas,automatic,truck,4wd,8950
+c382,1988,ford,f-150,excellent,gas,manual,truck,4wd,8000
+c383,2005,chrysler,pt cruiser,excellent,gas,automatic,hatchback,fwd,4000
+c384,2006,volkswagen,passat,good,gas,automatic,sedan,fwd,3200
+c385,2011,toyota,tacoma v6,excellent,gas,automatic,pickup,4wd,23995
+c386,2006,saturn,ion,excellent,gas,manual,coupe,fwd,4999
+c387,2007,audi,a4 2.0t,good,gas,automatic,sedan,fwd,5949
+c388,2016,nissan,frontier crew cab pro-4x,good,gas,automatic,pickup,4wd,29990
+c389,2004,subaru,forester,good,gas,automatic,wagon,4wd,1000
+c390,2014,toyota,tundra crewmax platinum,good,other,other,pickup,4wd,37990
+c391,2017,ford,expedition xlt sport,good,gas,other,SUV,4wd,29590
+c392,2013,dodge,grand caravan,good,gas,automatic,van,fwd,6490
+c393,1999,toyota,4runner,good,gas,automatic,truck,4wd,6000
+c394,1991,honda,acty,good,gas,other,truck,4wd,9990
+c395,1986,ford,ltd crown victoria,good,gas,automatic,sedan,rwd,5000
+c396,2014,dodge,charger,excellent,gas,automatic,sedan,rwd,18999
+c397,2007,ram,1500 mega cab,excellent,gas,automatic,truck,4wd,25950
+c398,2014,honda,odyssey,excellent,gas,automatic,van,fwd,13999
+c399,2008,jeep,commander limited,excellent,gas,automatic,SUV,rwd,7850
+c400,2016,gmc,sierra 2500hd,excellent,diesel,automatic,truck,4wd,52900
+c401,2018,hyundai,tucson,excellent,gas,automatic,SUV,4wd,17300
+c402,2013,ford,taurus,good,gas,automatic,sedan,4wd,15589
+c403,2017,jeep,wrangler sport s utility 2d,good,gas,other,other,4wd,31990
+c404,2011,honda,cr-v,good,gas,automatic,SUV,4wd,11100
+c405,2018,chevrolet,cruze,excellent,gas,automatic,sedan,fwd,10499
+c406,2007,lincoln,mkx,excellent,gas,automatic,SUV,4wd,5500
+c407,2015,dodge,challenger sxt,good,gas,automatic,coupe,rwd,15999
+c408,1997,mercedes-benz,benz e320,good,gas,automatic,sedan,rwd,2500
+c409,2011,buick,enclave,excellent,gas,automatic,SUV,fwd,9975
+c410,2014,ford,transit connect,excellent,gas,automatic,van,fwd,9500
+c411,2012,ford,f-150,excellent,gas,automatic,truck,4wd,27495
+c412,2015,jaguar,f-type coupe 2d,good,other,automatic,coupe,rwd,32990
+c413,2020,ford,f-350,like new,diesel,automatic,truck,4wd,75000
+c414,2014,chevrolet,silverado 1500 regular,good,other,automatic,pickup,4wd,25990
+c415,2017,lexus,es 350 sedan 4d,good,other,other,sedan,fwd,28590
+c416,2017,toyota,sienna xle,like new,gas,automatic,mini-van,rwd,21900
+c417,2013,ford,f-150 fx4,excellent,gas,automatic,truck,4wd,24900
+c418,2013,volkswagen,passat se,good,gas,automatic,sedan,fwd,7900
+c419,2019,mercedes-benz,gls550,excellent,gas,automatic,SUV,4wd,70750
+c420,2019,chevrolet,camaro lt coupe 2d,good,gas,other,coupe,rwd,27590
+c421,2011,dodge,caliber,excellent,gas,manual,SUV,fwd,3995
+c422,2009,gmc,c5500 bucket truck,excellent,diesel,automatic,truck,4wd,38988
+c423,2014,chrysler,300,excellent,gas,automatic,sedan,rwd,17111
+c424,2018,volkswagen,beetle 2.0t coast,good,gas,other,hatchback,fwd,22990
+c425,2013,nissan,altima,like new,gas,automatic,sedan,fwd,7200
+c426,2012,toyota,sienna,excellent,gas,automatic,wagon,fwd,16798
+c427,2013,honda,civic,excellent,gas,manual,sedan,fwd,11999
+c428,2012,nissan,cube 1.8,excellent,gas,automatic,wagon,fwd,6995
+c429,2008,gmc,sierra 1500,excellent,gas,automatic,pickup,4wd,10995
+c430,2020,chevrolet,silverado 2500 hd crew,good,diesel,other,pickup,4wd,53990
+c431,2002,bmw,325xi wagon,excellent,gas,automatic,wagon,4wd,2950
+c432,2017,volkswagen,golf tsi s hatchback,good,gas,other,sedan,fwd,16990
+c433,1996,cadillac,deville,excellent,gas,automatic,sedan,fwd,3500
+c434,2015,ford,super duty f-550 drw,good,diesel,automatic,truck,4wd,49990
+c436,2009,bmw,328i,excellent,gas,manual,coupe,rwd,9500
+c437,2010,chevrolet,camaro,like new,gas,automatic,coupe,rwd,11995
+c438,2017,jaguar,xf 20d premium sedan 4d,good,other,automatic,sedan,rwd,23990
+c439,2017,audi,a4,excellent,gas,automatic,wagon,4wd,33950
+c440,2001,ford,f-150 xlt,like new,gas,automatic,truck,4wd,9995
+c441,2020,buick,enclave,excellent,gas,automatic,SUV,fwd,30995
+c442,1981,jeep,cj7,like new,gas,automatic,SUV,4wd,95000
+c443,2018,ram,promaster 2500,good,gas,automatic,van,fwd,29995
+c444,2005,kia,sorento,good,gas,automatic,SUV,fwd,2995
+c445,2018,toyota,rav4 le,excellent,gas,automatic,SUV,fwd,17900
+c446,2014,volkswagen,jetta sportwagen 2.0l,good,diesel,other,wagon,fwd,17990
+c447,2010,subaru,forester,excellent,gas,automatic,SUV,4wd,7499
+c448,2013,lexus,ct200h f sport,excellent,hybrid,automatic,hatchback,fwd,15800
+c449,2016,chevrolet,suburban 1500,excellent,gas,automatic,SUV,rwd,46000
+c450,2012,mini,cooper countryman,good,gas,automatic,wagon,fwd,10224
+c451,2009,toyota,rav4,fair,gas,automatic,other,rwd,5000
+c452,2006,toyota,corolla,good,gas,automatic,sedan,fwd,3250
+c453,2005,chrysler,pt cruiser,good,gas,automatic,convertible,fwd,5400
+c454,2015,lexus,nx 200t sport utility 4d,good,gas,automatic,hatchback,fwd,23990
+c455,2016,ford,f-150,like new,gas,automatic,truck,4wd,25995
+c456,2015,jeep,grand cherokee limited 4x4,excellent,gas,automatic,SUV,4wd,22500
+c457,2009,nissan,sentra,good,gas,automatic,sedan,fwd,4200
+c458,2018,ford,transit van,good,gas,automatic,van,rwd,22750
+c459,2020,chevrolet,silverado 1500 lt 4x4,new,gas,automatic,truck,4wd,44495
+c460,2020,mazda,mazda3 preferred sedan 4d,good,other,other,sedan,fwd,21590
+c461,2006,nissan,xterra,good,gas,automatic,SUV,4wd,5995
+c462,2015,acura,tlx,excellent,gas,automatic,sedan,4wd,18995
+c463,2009,gmc,acadia,excellent,gas,automatic,SUV,4wd,9999
+c464,2017,kia,k900 premium sedan 4d,good,gas,automatic,sedan,rwd,23590
+c465,1997,chevrolet,silverado 1500,good,gas,automatic,pickup,rwd,12500
+c466,2018,ford,transit t150 xlt van,excellent,gas,automatic,van,rwd,34000
+c467,2020,ford,mustang gt premium coupe 2d,good,gas,other,coupe,rwd,39590
+c468,2004,bmw,325it,fair,gas,automatic,wagon,rwd,3000
+c469,2017,rover,range evoque se,good,gas,automatic,other,4wd,30590
+c470,2014,nissan,maxima,salvage,gas,automatic,sedan,fwd,4500
+c471,2004,ford,expedition,good,gas,automatic,SUV,rwd,3500
+c472,2016,gmc,sierra 2500hd,excellent,diesel,automatic,truck,4wd,53900
+c473,2014,toyota,camry hybrid xle sedan 4d,good,gas,other,sedan,fwd,16590
+c474,2018,mazda,mx-5 miata grand touring,good,gas,other,convertible,rwd,26990
+c475,1996,honda,accord,good,gas,automatic,sedan,fwd,1450
+c476,2018,ford,f150 supercrew cab xl,good,other,other,pickup,4wd,39990
+c477,2013,ford,fiesta,excellent,gas,automatic,sedan,fwd,6295
+c478,1995,chevrolet,corvette,excellent,gas,manual,coupe,rwd,17500
+c479,2005,toyota,avalon,good,gas,automatic,sedan,rwd,3500
+c480,1996,chevrolet,silverado 1500,excellent,gas,automatic,pickup,4wd,21950
+c481,2004,nissan,sentra ser spec v,good,gas,manual,sedan,fwd,5800
+c482,2019,chevrolet,silverado 1500 crew cab,excellent,gas,automatic,pickup,4wd,12000
+c483,1998,bmw,z3 convertible,good,gas,automatic,convertible,rwd,9900
+c484,2012,nissan,murano,excellent,gas,automatic,SUV,fwd,7999
+c485,2011,buick,enclave,fair,gas,automatic,SUV,4wd,3800
+c486,2019,kia,soul + wagon 4d,good,other,other,wagon,fwd,17990
+c487,2010,nissan,frontier,excellent,gas,automatic,pickup,rwd,10995
+c488,2012,jeep,patriot,excellent,gas,automatic,SUV,4wd,7980
+c489,2008,honda,fit sport,excellent,gas,automatic,hatchback,fwd,6500
+c490,2011,mercedes-benz,e-class,good,gas,automatic,sedan,rwd,9995
+c491,1997,dodge,dakota crew cab sport,salvage,gas,automatic,pickup,4wd,1500
+c492,2010,honda,civic,good,gas,automatic,sedan,fwd,6000
+c493,2011,jeep,wrangler,like new,gas,automatic,offroad,4wd,27000
+c494,2015,ford,transit passenger 350 xlt,excellent,gas,automatic,van,rwd,30000
+c495,2015,toyota,tacoma prerunner trd rwd,excellent,gas,automatic,truck,rwd,29995
+c496,2017,chrysler,300 300s sedan 4d,good,gas,other,sedan,rwd,21590
+c497,2006,toyota,tacoma,good,gas,automatic,pickup,4wd,11000
+c498,2003,honda,pilot,good,gas,automatic,SUV,4wd,3850
+c499,2012,mercedes-benz,e-class e 63 amg,good,gas,automatic,sedan,rwd,33990
+c500,2015,ford,f-150,excellent,gas,automatic,pickup,rwd,18500
+c501,2017,ford,mustang gt coupe 2d,good,gas,other,coupe,rwd,29990
+c502,2011,jeep,patriot,excellent,gas,automatic,SUV,4wd,8995
+c503,2020,hyundai,veloster n coupe 3d,good,gas,other,coupe,fwd,28990
+c504,2013,mini,cooper,excellent,gas,automatic,coupe,fwd,10399
+c505,2019,chrysler,300 touring l sedan 4d,good,other,other,sedan,rwd,21590
+c506,2002,gmc,sierra sle,excellent,gas,automatic,truck,4wd,19995
+c507,2000,ram,1500,good,gas,automatic,truck,rwd,2750
+c508,2006,nissan,sentra s sedan,excellent,gas,automatic,sedan,fwd,4200
+c509,2020,buick,encore gx select sport,good,gas,other,SUV,fwd,22590
+c510,2013,jeep,patriot,good,gas,automatic,SUV,rwd,7575
+c511,2001,porsche,911 carrera,good,gas,automatic,convertible,4wd,20000
+c512,2015,subaru,wrx sti,excellent,gas,manual,sedan,4wd,23000
+c513,2013,chevrolet,volt,excellent,hybrid,automatic,sedan,fwd,7995
+c514,2004,ford,f-150,good,gas,automatic,truck,rwd,2000
+c515,2008,lexus,gx 470,excellent,gas,automatic,SUV,4wd,17900
+c516,2008,nissan,frontier,good,gas,automatic,truck,rwd,9600
+c517,2009,infiniti,g37 sedan,excellent,gas,automatic,sedan,4wd,6950
+c518,2014,subaru,outback,excellent,gas,automatic,wagon,4wd,8995
+c519,2016,rover,superchar,like new,gas,automatic,SUV,4wd,4000
+c520,2017,bmw,3 series 340i sedan 4d,good,gas,automatic,sedan,rwd,31990
+c521,2003,toyota,camry,like new,gas,automatic,sedan,fwd,2800
+c522,1998,nissan,frontier king cab se,excellent,gas,manual,pickup,fwd,5400
+c523,1991,acura,legend coupe,fair,gas,automatic,coupe,fwd,1000
+c524,2015,ford,f-150 lariat,excellent,gas,automatic,truck,4wd,35900
+c525,2010,dodge,challenger,new,gas,automatic,other,rwd,20000
+c526,2014,chevrolet,cruze lt,good,gas,automatic,sedan,fwd,7500
+c527,2018,bmw,3 series,excellent,gas,automatic,sedan,rwd,23985
+c528,2017,bmw,2 series m240i coupe 2d,good,other,other,coupe,rwd,33990
+c529,2006,lexus,rx 400h,excellent,hybrid,automatic,SUV,fwd,8799
+c530,2018,toyota,4runner sr5 sport utility,good,gas,other,other,4wd,36990
+c531,2020,dodge,challenger r/t coupe 2d,good,gas,other,coupe,rwd,35990
+c532,2017,honda,civic,like new,gas,automatic,sedan,fwd,16000
+c533,2015,jeep,wrangler,like new,gas,automatic,SUV,4wd,27995
+c534,2004,toyota,4runner,excellent,gas,automatic,SUV,4wd,11000
+c535,2017,ram,1500 crew cab express pickup,good,gas,other,pickup,4wd,31990
+c536,2016,jeep,wrangler rubicon sport,good,gas,other,SUV,4wd,30590
+c537,2007,hyundai,sonata,excellent,gas,automatic,sedan,fwd,3299
+c538,2007,ford,expedition limited,excellent,gas,automatic,SUV,4wd,14500
+c540,2013,ford,f-150,excellent,gas,automatic,pickup,rwd,18890
+c541,2006,chevrolet,cobalt ss,good,gas,automatic,coupe,fwd,3495
+c542,2004,bmw,3 series 325i,good,gas,automatic,sedan,rwd,1500
+c543,2012,chevrolet,camaro,like new,gas,automatic,coupe,rwd,12000
+c544,2012,nissan,rogue,excellent,gas,automatic,SUV,4wd,9499
+c545,2013,hyundai,veloster base 3dr coupe,excellent,gas,automatic,hatchback,fwd,6000
+c546,1998,honda,accord,good,gas,automatic,sedan,fwd,1000
+c547,1955,chevrolet,resto-mod,excellent,gas,manual,sedan,rwd,30000
+c548,2016,jeep,patriot sport suv 4d,good,gas,other,other,fwd,15990
+c549,2004,ford,expedition,excellent,gas,automatic,SUV,rwd,6599
+c550,2013,toyota,camry,excellent,gas,automatic,sedan,fwd,12999
+c551,2014,nissan,altima s,fair,gas,automatic,sedan,fwd,5000
+c552,2013,hyundai,elantra,excellent,gas,automatic,coupe,fwd,7733
+c553,2009,toyota,camry,good,gas,automatic,sedan,fwd,3695
+c554,2006,saturn,ion quad coupe,good,gas,automatic,coupe,fwd,3500
+c555,2012,toyota,highlander limited,excellent,gas,automatic,SUV,4wd,13995
+c556,2014,toyota,corolla s plus sedan 4d,good,gas,automatic,sedan,fwd,10990
+c557,2013,dodge,charger,like new,gas,automatic,sedan,rwd,19500
+c558,2014,ford,focus st hatchback 4d,good,other,other,hatchback,fwd,18990
+c559,2007,lexus,rx350,good,gas,automatic,SUV,fwd,7400
+c560,2017,ford,escape titanium 4wd,excellent,gas,automatic,SUV,4wd,16500
+c561,1998,mercury,sable,good,gas,automatic,sedan,fwd,1500
+c562,2014,chevrolet,express,excellent,gas,automatic,truck,rwd,15000
+c563,2008,jeep,liberty,good,gas,automatic,SUV,4wd,10990
+c564,2008,subaru,impreza,excellent,gas,manual,sedan,4wd,10995
+c565,2016,audi,2016 a3 sportback e-tron,excellent,hybrid,automatic,hatchback,fwd,19988
+c566,2012,chevrolet,malibu,excellent,gas,automatic,sedan,fwd,7995
+c567,2015,buick,verano sedan 4d,good,gas,other,sedan,fwd,17990
+c568,2013,bmw,535i xdrive awd,excellent,gas,automatic,sedan,4wd,17995
+c569,2013,chevrolet,avalanche black,good,gas,other,pickup,4wd,29990
+c571,2015,bmw,320i xdrive,excellent,gas,automatic,sedan,4wd,23500
+c572,2010,chevrolet,malibu ltz,excellent,gas,automatic,sedan,fwd,6950
+c574,2019,ford,mustang gt premium coupe 2d,good,gas,other,coupe,rwd,38590
+c575,2015,chrysler,200,excellent,gas,automatic,sedan,fwd,8499
+c576,2011,ford,f150 supercrew cab lariat,good,gas,automatic,truck,4wd,15000
+c577,2006,ford,e350 van,good,gas,automatic,van,rwd,6995
+c578,2006,chrysler,town & country,good,gas,automatic,mini-van,fwd,5850
+c579,2017,infiniti,q50 red sport 400 sedan,good,other,other,sedan,rwd,32590
+c580,2013,ford,escape,like new,gas,automatic,SUV,fwd,9500
+c582,2011,buick,lucern,excellent,gas,automatic,sedan,fwd,6995
+c583,2013,jeep,grand cherokee overland 4x4,good,gas,automatic,SUV,4wd,18500
+c584,2015,chevrolet,silverado 1500 lt 2wd,good,gas,automatic,pickup,rwd,28988
+c585,2011,ford,e-250 cargo van,good,gas,automatic,van,rwd,7970
+c586,2004,volvo,xc70,good,gas,automatic,wagon,4wd,2400
+c587,2015,ford,mustang gt premium coupe 2d,good,gas,other,coupe,rwd,35990
+c588,2000,jeep,cherokee,good,gas,automatic,SUV,4wd,4200
+c589,2015,volkswagen,jetta sedan,excellent,gas,automatic,sedan,fwd,10299
+c590,2007,honda,accord,good,gas,automatic,sedan,fwd,3900
+c591,2006,chevrolet,equinox lt,good,gas,automatic,SUV,4wd,5495
+c592,2014,chevrolet,camaro,excellent,gas,automatic,coupe,rwd,25999
+c593,2007,chevrolet,tahoe ls,good,gas,automatic,SUV,4wd,12995
+c594,1999,toyota,rav 4 4wd 5 speed,excellent,gas,manual,SUV,4wd,5950
+c595,2012,ford,mustang,like new,gas,automatic,coupe,rwd,15000
+c597,2008,ford,edge sel,excellent,gas,automatic,SUV,4wd,7995
+c598,2014,audi,a4,excellent,gas,automatic,sedan,rwd,13988
+c599,2019,kia,soul wagon 4d,good,gas,other,wagon,fwd,14990
+c600,2008,honda,accord,good,gas,automatic,sedan,fwd,5800
+c601,2005,gmc,sierra,excellent,gas,automatic,truck,rwd,8995
+c602,2018,honda,clarity,excellent,gas,automatic,sedan,fwd,20995
+c603,2013,gmc,yukon xl,excellent,gas,automatic,SUV,4wd,14799
+c604,2004,honda,odyssey,excellent,gas,automatic,mini-van,fwd,4800
+c605,2017,bmw,x1 xdrive 28i,like new,gas,automatic,SUV,4wd,26500
+c606,2011,ford,f150 lariat supercrew,excellent,gas,automatic,truck,rwd,17900
+c607,2007,honda,civic,good,gas,automatic,sedan,fwd,4500
+c608,2016,cadillac,srx,like new,gas,automatic,SUV,rwd,18500
+c609,2006,cadillac,srx,like new,gas,automatic,SUV,4wd,5900
+c610,1999,toyota,avalon xls,good,gas,automatic,sedan,fwd,3900
+c611,2004,chevrolet,silverado,good,diesel,automatic,truck,rwd,13000
+c612,2009,lincoln,navigator,like new,gas,automatic,SUV,4wd,17995
+c613,1994,jeep,grand cherokee laredo,good,gas,automatic,SUV,4wd,2500
+c614,2005,lexus,es 330,good,gas,automatic,sedan,fwd,4500
+c615,2014,gmc,sierra 1500,excellent,gas,automatic,truck,4wd,29950
+c616,2002,jeep,grand cherokee,good,gas,automatic,SUV,4wd,2850
+c617,2019,chevrolet,trax lt sport utility,good,gas,other,hatchback,fwd,17990
+c618,2018,nissan,rogue,excellent,gas,automatic,SUV,4wd,22995
+c619,2020,buick,encore gx essence sport,good,other,other,other,fwd,26990
+c620,2010,ford,f150,good,gas,automatic,pickup,rwd,9995
+c621,2016,infiniti,qx80 sport utility 4d,good,gas,automatic,SUV,rwd,32990
+c622,2018,bmw,4 series 430i convertible 2d,good,gas,other,convertible,rwd,31590
+c623,2018,ford,f150 lariat,excellent,gas,automatic,truck,4wd,36500
+c624,2019,tesla,model 3 standard range,good,electric,other,sedan,rwd,36590
+c625,2015,ford,f150,excellent,gas,automatic,pickup,4wd,36777
+c626,2014,bmw,6 series 640i convertible 2d,good,gas,automatic,other,rwd,34990
+c627,2012,honda,civic,excellent,gas,automatic,sedan,fwd,8399
+c628,2000,ford,e350,excellent,diesel,automatic,van,rwd,19500
+c629,2019,lincoln,continental reserve,good,gas,other,sedan,fwd,41990
+c630,2006,audi,a4,excellent,gas,automatic,sedan,4wd,5500
+c631,2008,chevrolet,silverado lt 1500,excellent,gas,automatic,pickup,rwd,14900
+c632,2011,ford,fusion hybrid,good,gas,automatic,coupe,fwd,3500
+c633,2002,volkswagen,jetta gls,good,gas,automatic,sedan,fwd,5995
+c634,2010,toyota,highlander limited,excellent,gas,automatic,SUV,fwd,14995
+c635,2004,ford,f-250,excellent,diesel,automatic,truck,4wd,7500
+c636,2004,toyota,4runner,good,gas,automatic,wagon,4wd,10995
+c637,2016,ford,f-150,good,gas,automatic,truck,rwd,29900
+c638,2010,mazda,5,good,gas,automatic,mini-van,fwd,3900
+c639,2019,subaru,crosstrek,excellent,gas,automatic,wagon,4wd,14900
+c640,2016,ford,fusion s sedan 4d,good,gas,other,sedan,fwd,15590
+c641,2001,toyota,camry,like new,gas,automatic,sedan,fwd,4995
+c642,2017,chevrolet,silverado 1500,good,gas,automatic,pickup,4wd,16500
+c643,2020,nissan,sentra s sedan 4d,good,gas,other,sedan,fwd,18990
+c644,2015,ford,f-350 chassis,excellent,diesel,automatic,pickup,4wd,34997
+c645,2016,ford,fusion,excellent,gas,automatic,sedan,fwd,15995
+c646,2011,honda,cive se,good,gas,automatic,sedan,fwd,5995
+c647,1973,ford,mustang mach 1,excellent,gas,automatic,coupe,rwd,18000
+c648,2008,mercury,mariner,good,gas,automatic,SUV,fwd,4750
+c649,2012,dodge,challenger sxt coupe,excellent,gas,automatic,coupe,rwd,11997
+c650,2011,honda,odyssey ex,excellent,gas,automatic,van,fwd,8675
+c651,2014,kia,sorento lx - awd - rear camera - bluetooth -,excellent,gas,automatic,SUV,4wd,10988
+c652,2015,toyota,prius three hatchback 4d,good,hybrid,other,hatchback,fwd,16590
+c653,2020,volkswagen,passat s sedan 4d,good,gas,other,sedan,fwd,20590
+c654,2017,bmw,4 series 440i gran coupe 4d,good,gas,other,coupe,rwd,31590
+c655,2016,cadillac,cts 2.0 standard sedan,good,gas,other,sedan,rwd,23990
+c656,2016,honda,pilot,excellent,gas,automatic,SUV,4wd,18999
+c657,2014,kia,forte,like new,gas,automatic,sedan,fwd,7499
+c658,2020,acura,ilx premium and a-spec,good,gas,other,sedan,fwd,28590
+c659,2005,jeep,wrangler se,excellent,gas,manual,convertible,4wd,14900
+c660,1998,jeep,grand cherokee,good,gas,automatic,offroad,rwd,2500
+c661,2008,toyota,sequoia,excellent,gas,automatic,other,4wd,16995
+c662,2014,jeep,wrangler unlimited rubicon,good,gas,other,SUV,4wd,33590
+c663,2020,kia,rio s sedan 4d,good,gas,other,sedan,fwd,15990
+c664,2019,chrysler,300 300s sedan 4d,good,other,other,sedan,rwd,29990
+c665,2005,ford,crown victoria police,fair,gas,automatic,sedan,rwd,1950
+c666,2008,dodge,grand caravan,good,gas,automatic,mini-van,fwd,5617
+c667,2017,mitsubishi,outlander sport es,good,gas,automatic,other,fwd,14588
+c669,1994,toyota,4runner sr5,good,gas,manual,SUV,4wd,5000
+c670,2020,infiniti,qx60 luxe sport utility,good,gas,other,other,fwd,38990
+c671,2000,gmc,yukon xl 2500,good,gas,automatic,SUV,4wd,4000
+c672,2014,chevrolet,camaro rs,excellent,gas,automatic,coupe,rwd,25500
+c673,2014,hyundai,sonata,excellent,gas,automatic,sedan,fwd,8749
+c674,2018,kia,cadenza premium sedan 4d,good,gas,automatic,sedan,fwd,23990
+c675,2013,chevrolet,corvette grand sport,good,gas,other,other,rwd,38990
+c676,2003,chevrolet,suburban,good,gas,automatic,SUV,rwd,3800
+c677,2005,chevrolet,avalanche,excellent,gas,automatic,SUV,4wd,15900
+c678,2005,ford,focus,good,gas,automatic,sedan,fwd,3495
+c679,2005,chevrolet,silverado 2500hd,good,diesel,automatic,pickup,4wd,13500
+c680,2012,chevrolet,silverado 1500,like new,gas,automatic,truck,4wd,19995
+c681,2013,bmw,x3,excellent,gas,automatic,SUV,4wd,10995
+c682,2011,toyota,sienna se 8 passenger,excellent,gas,automatic,mini-van,fwd,13995
+c683,2011,hyundai,sonata,excellent,gas,automatic,sedan,fwd,6800
+c684,2006,chrysler,pacifica,excellent,gas,automatic,SUV,fwd,2600
+c685,2011,ford,f-150,excellent,gas,automatic,pickup,4wd,22500
+c686,2018,jaguar,xe 25t prestige sedan 4d,good,other,other,sedan,rwd,28990
+c687,2012,subaru,legacy 2.5i premium,excellent,gas,automatic,sedan,4wd,8499
+c688,2011,honda,accord sedan,good,gas,automatic,sedan,rwd,5000
+c689,2018,jeep,wrangler golden eagle (jk),good,gas,other,other,4wd,28990
+c690,1999,dodge,dakota sport,fair,gas,automatic,pickup,4wd,5500
+c691,2018,ford,fusion energi plug-in,good,hybrid,other,sedan,fwd,18590
+c692,2006,toyota,tacoma,good,gas,automatic,pickup,rwd,8200
+c693,2017,ford,transit 250 cargo van,excellent,gas,automatic,truck,rwd,24950
+c694,2013,subaru,xv crosstrek,excellent,gas,other,wagon,4wd,14995
+c695,2016,chevrolet,spark ev 1lt hatchback,good,electric,other,hatchback,fwd,12590
+c696,2015,kia,forte,excellent,gas,automatic,sedan,fwd,7700
+c697,2007,ford,f-150 saleen,excellent,gas,automatic,pickup,rwd,24999
+c698,2016,chevrolet,silverado 1500 double,good,gas,other,pickup,4wd,34590
+c699,2000,subaru,outback limited,good,gas,automatic,hatchback,4wd,4500
+c700,2009,ram,1500 4x4,excellent,gas,automatic,truck,4wd,10500
+c701,2017,mercedes-benz,b-class b 250e,good,gas,other,hatchback,fwd,19990
+c702,2007,chevrolet,silverado,good,gas,automatic,truck,rwd,9300
+c703,2019,chevrolet,malibu,good,gas,automatic,sedan,fwd,19995
+c704,2003,gmc,envoy xl,excellent,gas,automatic,SUV,4wd,5500
+c705,2012,bmw,3-series,good,gas,other,coupe,4wd,11995
+c706,2013,ford,focus titanium,excellent,gas,automatic,hatchback,fwd,10500
+c707,2011,subaru,impreza wrx,like new,gas,automatic,wagon,4wd,18900
+c708,2017,nissan,frontier desert runner,like new,gas,automatic,truck,rwd,27333
+c709,2012,ford,f-150,good,gas,automatic,truck,rwd,17500
+c710,1990,buick,reatta,excellent,gas,automatic,convertible,fwd,12999
+c712,2015,toyota,tacoma,like new,gas,automatic,truck,4wd,38950
+c713,2016,chevrolet,colorado extended cab,good,gas,other,pickup,4wd,24590
+c714,2015,audi,s3,excellent,gas,automatic,sedan,4wd,24995
+c715,2013,bmw,1 series 135i coupe 2d,good,gas,other,coupe,rwd,19590
+c716,2005,toyota,prius hybrid,fair,hybrid,automatic,hatchback,fwd,2500
+c717,2007,chevrolet,colorado lt,good,gas,automatic,pickup,4wd,13499
+c718,2008,saturn,aura xe,excellent,gas,automatic,sedan,fwd,3175
+c719,2017,chrysler,pacifica touring-l,like new,gas,automatic,van,fwd,11795
+c720,2016,chevrolet,colorado crew cab z71,good,other,other,pickup,4wd,30990
+c721,2018,ram,1500 crew cab big horn,good,other,other,pickup,4wd,35590
+c723,2019,chevrolet,silverado 1500 crew,good,gas,other,pickup,4wd,39590
+c724,2015,ford,focus se hatchback 4d,good,other,automatic,hatchback,fwd,11590
+c725,2018,volkswagen,jetta 1.4t s sedan 4d,good,gas,automatic,sedan,fwd,15590
+c726,2013,kia,rio,excellent,gas,automatic,sedan,fwd,7999
+c727,2015,kia,optima sx turbo,excellent,gas,automatic,sedan,fwd,12995
+c728,2010,toyota,prius,excellent,hybrid,automatic,hatchback,fwd,7495
+c729,2011,toyota,camry,excellent,gas,automatic,sedan,fwd,8200
+c730,2011,ford,f350 xlt,excellent,diesel,automatic,truck,4wd,20988
+c731,2008,chevrolet,cobalt lt,fair,gas,automatic,sedan,fwd,1450
+c732,2018,dodge,durango,excellent,gas,automatic,SUV,4wd,27500
+c733,2014,toyota,camry se sport,fair,gas,automatic,sedan,fwd,9200
+c735,2010,chevrolet,silverado 1500,good,gas,automatic,truck,4wd,13900
+c736,2014,chevrolet,malibu ls,excellent,gas,automatic,sedan,fwd,8367
+c737,1978,chevrolet,corvette,like new,gas,automatic,coupe,rwd,10999
+c738,2010,toyota,tundra 4x4,good,gas,automatic,truck,4wd,15500
+c739,2015,chrysler,300 300s sedan 4d,good,other,other,sedan,rwd,19990
+c740,2011,ford,f350,excellent,diesel,automatic,truck,rwd,22988
+c741,2008,volvo,xc90,good,gas,automatic,SUV,fwd,6499
+c742,2018,toyota,tacoma,like new,gas,automatic,truck,4wd,33000
+c743,2015,toyota,tacoma trd off road,excellent,gas,automatic,truck,rwd,29995
+c744,2008,saturn,aura,good,gas,automatic,sedan,rwd,5995
+c745,2016,ford,mustang,excellent,gas,automatic,convertible,rwd,22900
+c746,2005,toyota,highlander,good,gas,automatic,SUV,fwd,7995
+c747,2007,honda,odyssey ex,excellent,gas,automatic,mini-van,fwd,2800
+c748,1981,chevrolet,corvette,fair,gas,automatic,coupe,rwd,8000
+c749,2014,chrysler,200,like new,gas,automatic,convertible,fwd,20000
+c750,2009,dodge,journey sxt awd,excellent,electric,automatic,SUV,4wd,6500
+c751,2017,subaru,forester limited,excellent,gas,automatic,SUV,4wd,14900
+c752,2006,subaru,impreza outback sport,good,gas,automatic,hatchback,4wd,4800
+c753,2015,ford,mustang gt premium,good,gas,other,other,rwd,34590
+c754,2004,chrysler,pacifica,good,gas,automatic,wagon,fwd,2300
+c755,1966,chevrolet,ii,excellent,gas,manual,coupe,rwd,26000
+c756,2013,chevrolet,silverado 1500,good,gas,automatic,truck,rwd,22988
+c757,2002,dodge,caravan sport,fair,gas,automatic,mini-van,fwd,900
+c758,2014,ford,escape,excellent,gas,automatic,SUV,4wd,12999
+c759,2012,audi,a7 3.0t quattro,excellent,gas,automatic,sedan,4wd,16995
+c760,2011,buick,lacrosse,excellent,gas,automatic,sedan,fwd,8750
+c761,2001,chevrolet,silverado,good,gas,automatic,pickup,rwd,4900
+c762,2014,lexus,ls 460 sedan 4d,good,diesel,other,sedan,rwd,28990
+c763,2013,cadillac,ats4 performance,excellent,gas,automatic,sedan,4wd,16495
+c764,2012,subaru,forester 2.5i premium,good,gas,automatic,SUV,4wd,11300
+c765,2000,honda,accord,good,gas,automatic,sedan,fwd,2500
+c766,2019,toyota,tundra trd off road,like new,gas,automatic,pickup,4wd,41900
+c767,2011,ford,fusion se,good,gas,automatic,sedan,fwd,6995
+c768,2006,dodge,dakota,excellent,gas,manual,pickup,4wd,12995
+c769,2015,ram,3500 laramie longhorn,excellent,diesel,automatic,pickup,4wd,57500
+c770,1997,ford,f-150,fair,gas,automatic,truck,4wd,1000
+c772,2018,subaru,crosstrek limited,excellent,gas,automatic,SUV,4wd,16500
+c774,2018,toyota,rav4,excellent,gas,automatic,SUV,4wd,18980
+c775,2018,chevrolet,colorado crew cab work,good,gas,other,pickup,4wd,29990
+c776,1974,volkswagen,beetle,good,gas,manual,convertible,rwd,10000
+c777,2018,mitsubishi,outlander phev sel,good,hybrid,other,SUV,4wd,21590
+c778,2009,cadillac,cts awd,good,gas,automatic,sedan,4wd,6900
+c779,2006,ford,escape hybrid,excellent,hybrid,automatic,SUV,4wd,4200
+c780,2018,lincoln,mkz premiere sedan 4d,good,gas,other,sedan,fwd,24990
+c781,2016,dodge,g. caravan se,like new,gas,automatic,mini-van,fwd,13995
+c782,2013,bmw,x5,good,gas,automatic,SUV,4wd,16500
+c783,2004,pontiac,grand prix,good,gas,automatic,sedan,fwd,4000
+c784,2017,nissan,titan single cab sv,good,gas,other,pickup,4wd,26990
+c785,2008,toyota,camry,excellent,gas,manual,sedan,fwd,3995
+c786,2006,toyota,sequoia sr5 4x2,good,gas,automatic,other,rwd,9494
+c787,1972,buick,gsx & gn,fair,gas,automatic,coupe,rwd,12000
+c788,1998,pontiac,firebird,good,gas,manual,coupe,rwd,26995
+c789,1970,volkswagen,dune buggy,excellent,gas,manual,convertible,rwd,2500
+c790,2013,hyundai,santa fe sport awd,excellent,gas,automatic,SUV,4wd,10450
+c791,2017,ford,edge sel,excellent,gas,automatic,SUV,fwd,16990
+c793,2015,ram,diesels cummins 2500,like new,diesel,automatic,truck,4wd,37900
+c794,2018,mazda,cx-5 grand touring sport,good,gas,other,SUV,fwd,24990
+c795,2018,toyota,camry se,good,gas,automatic,sedan,fwd,20988
+c796,2014,nissan,maxima 3.5 s,good,other,automatic,sedan,fwd,12788
+c797,1977,chevrolet,el camino,excellent,gas,automatic,truck,rwd,9000
+c798,2003,chrysler,pt cruiser,excellent,gas,automatic,hatchback,fwd,2500
+c799,2019,chevrolet,silverado 1500 ld,good,gas,other,pickup,4wd,34590
+c800,2008,ford,f150,good,gas,automatic,pickup,rwd,10995
+c801,2007,subaru,impreza wrx limited,excellent,gas,manual,sedan,4wd,9000
+c802,2018,hyundai,santa fe sport,excellent,gas,automatic,SUV,fwd,16777
+c803,2002,chevrolet,tahoe,excellent,gas,automatic,SUV,4wd,5995
+c804,2009,toyota,prius,excellent,hybrid,automatic,other,fwd,4995
+c805,2014,chevrolet,silverado 2500 hd crew,good,other,other,pickup,4wd,32590
+c806,2005,toyota,tundra,good,gas,automatic,truck,4wd,12950
+c807,2018,ford,c-max hybrid se wagon 4d,good,hybrid,other,wagon,fwd,16590
+c808,2015,ford,transit connect,excellent,gas,automatic,van,rwd,13500
+c809,2015,honda,accord ex-l,excellent,gas,automatic,sedan,fwd,18750
+c810,2020,ford,super duty f-250 srw,excellent,diesel,automatic,pickup,4wd,63900
+c811,2013,jeep,wrangler rubicon sport,good,gas,other,SUV,4wd,26590
+c812,2009,volkswagen,touareg,good,gas,automatic,SUV,fwd,3500
+c813,2015,subaru,impreza premium,good,gas,automatic,wagon,4wd,10650
+c814,1981,volkswagen,vanagon,good,gas,manual,van,rwd,18000
+c815,2013,ford,transit connect,excellent,gas,automatic,mini-van,fwd,3550
+c816,2004,jeep,liberty,excellent,gas,automatic,SUV,4wd,3500
+c817,2012,lexus,rx350,excellent,gas,automatic,SUV,fwd,17950
+c818,2017,chevrolet,silverado 1500,good,other,automatic,pickup,4wd,27985
+c819,2012,ford,focus se,excellent,gas,automatic,sedan,fwd,5999
+c820,2008,ford,escape,good,gas,automatic,SUV,4wd,5950
+c821,2007,ford,edge,excellent,gas,automatic,sedan,4wd,8900
+c822,2014,ford,fiesta st hatchback 4d,good,gas,manual,hatchback,fwd,11555
+c823,2018,audi,a4 ultra premium sedan 4d,good,other,other,sedan,fwd,25990
+c824,1997,ford,f-800,good,diesel,manual,truck,rwd,38950
+c825,1967,chevrolet,c10 truck,good,gas,automatic,truck,rwd,23000
+c826,2013,volkswagen,tiguan,excellent,gas,automatic,SUV,4wd,12995
+c827,2015,volkswagen,golf tdi sel,good,diesel,other,sedan,fwd,17990
+c828,2013,bmw,535i xdrive,excellent,gas,automatic,sedan,4wd,13200
+c829,2003,ford,explorer xlt 4x4,excellent,gas,automatic,SUV,4wd,2950
+c830,2004,honda,civic,good,gas,automatic,sedan,fwd,3500
+c831,1999,mercury,sable,good,gas,automatic,sedan,fwd,800
+c832,2002,buick,lesabre limited,good,gas,automatic,sedan,fwd,2750
+c833,2013,bmw,6 series,like new,gas,automatic,sedan,rwd,27900
+c834,2017,hyundai,elantra,excellent,gas,automatic,sedan,fwd,14753
+c835,2015,chevrolet,express passenger,good,gas,automatic,van,rwd,16950
+c836,2018,nissan,altima 2.5 sr sedan 4d,good,other,automatic,sedan,fwd,18590
+c837,2013,toyota,camry xle,like new,gas,automatic,sedan,fwd,500
+c838,2011,buick,regal,fair,gas,manual,sedan,fwd,2498
+c839,2018,kia,soul wagon 4d,good,gas,other,wagon,fwd,15990
+c840,2015,chevrolet,cruze lt,like new,gas,automatic,wagon,fwd,2000
+c841,2018,ram,1500 quad cab harvest pickup,good,gas,other,pickup,4wd,32990
+c842,2018,ford,mustang,excellent,gas,automatic,coupe,rwd,28900
+c843,2012,mini,cooper countryman,good,gas,automatic,wagon,4wd,8000
+c844,2012,ford,fusion se,excellent,gas,automatic,sedan,fwd,4500
+c845,2010,ram,2500,good,gas,automatic,truck,4wd,20990
+c846,1985,ford,bronco xlt,good,gas,automatic,SUV,4wd,9000
+c847,2013,gmc,acadia,excellent,gas,automatic,SUV,4wd,13500
+c848,2019,ford,mustang ecoboost - rear camera - bluetooth -,excellent,gas,automatic,coupe,rwd,25988
+c849,2018,ram,1500 crew cab big horn,good,gas,other,pickup,4wd,35990
+c850,2016,kia,soul,good,gas,automatic,wagon,fwd,11995
+c851,2013,ram,2500 tradesman,excellent,gas,automatic,pickup,4wd,19995
+c852,2005,subaru,outback,fair,gas,manual,wagon,4wd,6495
+c853,2013,toyota,tacoma access cab pickup,good,other,other,pickup,4wd,27590
+c854,2002,honda,civic,fair,gas,manual,coupe,fwd,1500
+c855,2014,ram,2500 slt 4x4,excellent,gas,automatic,truck,4wd,34999
+c856,2010,toyota,corolla s,good,gas,automatic,sedan,fwd,6250
+c858,2009,saturn,aura hybrid,excellent,hybrid,automatic,sedan,fwd,6700
+c859,2010,ford,expedition,excellent,gas,automatic,SUV,rwd,9900
+c860,2015,hyundai,sonata echo,excellent,gas,automatic,sedan,fwd,999
+c861,2016,chevrolet,malibu limited ltz,good,gas,other,sedan,fwd,15990
+c862,1992,ram,d350,good,diesel,automatic,truck,rwd,7500
+c863,1998,ford,mustang cobra,excellent,hybrid,manual,coupe,rwd,12500
+c864,2019,chevrolet,trax lt sport utility,good,gas,other,hatchback,fwd,16590
+c865,2014,dodge,durango,excellent,gas,automatic,SUV,4wd,19995
+c866,2013,dodge,challenger,excellent,gas,automatic,coupe,rwd,17999
+c867,1998,ford,e250 econoline,fair,gas,automatic,van,rwd,1400
+c868,2006,honda,odyssey ex-l,like new,gas,automatic,van,fwd,3499
+c869,2011,honda,pilot 2wd 4dr lx,excellent,gas,automatic,SUV,fwd,7900
+c870,2013,volvo,s60 t5 sedan 4d,good,gas,other,sedan,fwd,12990
+c871,2007,chevrolet,corvette base,excellent,gas,automatic,convertible,rwd,28500
+c874,2008,chevrolet,silverado,excellent,gas,automatic,truck,4wd,15900
+c875,2012,ford,f250,excellent,gas,automatic,truck,4wd,14988
+c876,2018,jeep,wrangler,excellent,gas,automatic,offroad,4wd,29999
+c877,2017,gmc,acadia sle-1 sport utility,good,gas,other,SUV,fwd,21990
+c878,2014,chrysler,300 300c sedan 4d,good,other,other,sedan,rwd,21990
+c879,2011,jeep,grand cherokee overland 4x4,excellent,gas,automatic,SUV,4wd,15750
+c880,2012,toyota,prius hybrid,good,hybrid,automatic,hatchback,fwd,7200
+c881,2014,honda,accord exl v6,excellent,gas,automatic,coupe,fwd,12990
+c882,2013,nissan,pathfinder sv 4x4,excellent,gas,automatic,SUV,4wd,15995
+c883,2018,chevrolet,silverado 1500,good,gas,automatic,truck,4wd,37995
+c884,2014,chevrolet,impala,like new,gas,automatic,sedan,fwd,13995
+c885,2019,dodge,challenger r/t coupe 2d,good,gas,other,coupe,rwd,35590
+c886,2014,chevrolet,cruze,excellent,gas,automatic,sedan,fwd,8995
+c887,2001,ford,focus coupe,good,gas,manual,coupe,fwd,800
+c888,2015,jeep,cherokee,excellent,gas,automatic,SUV,4wd,14888
+c889,2004,ford,e350 cargo van,fair,gas,automatic,van,rwd,6000
+c890,2018,mercedes-benz,e-class e 300,good,gas,other,sedan,rwd,33990
+c891,2016,nissan,juke,excellent,gas,automatic,sedan,fwd,1000
+c892,2016,nissan,maxima 3.5 s,good,gas,automatic,sedan,fwd,13497
+c893,2007,volvo,xc90,good,gas,automatic,SUV,4wd,4900
+c894,2018,gmc,acadia,good,gas,automatic,SUV,4wd,35000
+c895,1999,lexus,es300 sedan,good,gas,automatic,sedan,fwd,4700
+c896,2001,ford,excursion limited,fair,gas,automatic,SUV,4wd,5000
+c897,2001,honda,civic,good,gas,automatic,sedan,fwd,2500
+c898,2018,chevrolet,silverado 1500,excellent,gas,automatic,sedan,4wd,34988
+c899,2007,kia,sportage lx,good,gas,automatic,SUV,fwd,4995
+c900,2017,nissan,versa,excellent,gas,manual,coupe,fwd,6000
+c901,2015,chrysler,200,excellent,gas,automatic,sedan,fwd,8915
+c902,2014,gmc,sierra 1500,excellent,gas,automatic,truck,4wd,16901
+c903,2016,chevrolet,silverado 2500 ltz,like new,gas,automatic,truck,4wd,32999
+c904,2016,subaru,legacy,good,gas,automatic,sedan,4wd,13450
+c905,2016,chevrolet,colorado extended cab,good,gas,other,pickup,4wd,29990
+c906,2007,volkswagen,passat 2.0t,excellent,gas,automatic,sedan,fwd,3800
+c908,2011,toyota,camry le,excellent,gas,automatic,sedan,fwd,7995
+c909,2011,hyundai,equus,excellent,gas,automatic,sedan,rwd,12500
+c910,2017,lincoln,navigator l select sport,good,other,automatic,SUV,4wd,40990
+c911,2004,gmc,sierra 1500,excellent,gas,automatic,pickup,rwd,10000
+c912,2007,chevrolet,tahoe lt,good,gas,automatic,SUV,4wd,5000
+c913,2018,jeep,grand cherokee trailhawk,good,gas,other,other,4wd,34990
+c914,2017,rover,sport svr,excellent,gas,automatic,SUV,4wd,74999
+c915,2015,subaru,forester,excellent,gas,manual,SUV,4wd,14900
+c916,2009,hyundai,genesis,excellent,gas,automatic,sedan,fwd,7490
+c917,2007,lexus,rx 350,good,gas,automatic,SUV,fwd,11499
+c918,2020,ford,mustang gt coupe 2d,good,gas,other,coupe,rwd,40990
+c919,2013,ford,f-150 xlt,excellent,gas,automatic,pickup,4wd,18999
+c920,2013,ford,escape,excellent,gas,automatic,SUV,fwd,9491
+c921,2015,ford,fiesta st hatchback 4d,good,gas,other,hatchback,fwd,19590
+c922,2016,lexus,rx 350,like new,gas,automatic,SUV,4wd,34900
+c923,2011,ford,super duty f-450 drw,good,diesel,automatic,truck,4wd,29990
+c924,2018,ford,taurus sel sedan 4d,good,gas,other,sedan,fwd,20590
+c925,2015,ford,super duty f-250 srw,excellent,diesel,automatic,truck,4wd,48900
+c926,2018,hyundai,sonata sel sedan 4d,good,gas,other,sedan,fwd,18590
+c927,2018,hyundai,kona,excellent,gas,automatic,SUV,fwd,16988
+c928,2007,lexus,es 350,excellent,gas,automatic,sedan,fwd,13997
+c929,2019,honda,insight hybrid,excellent,hybrid,automatic,coupe,fwd,22700
+c930,2008,acura,tl,excellent,gas,automatic,sedan,fwd,6900
+c931,2007,chevrolet,silverado 1500,excellent,gas,automatic,pickup,rwd,14900
+c932,2011,mitsubishi,outlander,excellent,gas,automatic,SUV,fwd,6499
+c933,2005,jeep,grand cherokee,good,gas,automatic,SUV,4wd,4150
+c934,2014,ford,escape,excellent,gas,automatic,SUV,4wd,13999
+c935,2012,mercedes-benz,c250,good,gas,automatic,sedan,rwd,9975
+c936,2013,nissan,altima,excellent,gas,automatic,sedan,fwd,6890
+c937,2013,kia,optima,excellent,gas,automatic,sedan,fwd,10500
+c938,2016,gmc,acadia,excellent,gas,automatic,SUV,4wd,19600
+c939,2008,honda,odyssey ex-l,good,gas,automatic,mini-van,fwd,6500
+c940,2008,ford,econoline cargo van,good,gas,automatic,truck,rwd,24990
+c941,2017,honda,cr-v,like new,gas,automatic,SUV,fwd,24900
+c942,2011,ram,2500,excellent,gas,automatic,truck,4wd,28500
+c943,2003,toyota,rav4,excellent,gas,automatic,SUV,fwd,5900
+c944,1995,ford,f-150,good,gas,automatic,pickup,rwd,2800
+c945,2002,toyota,camry,excellent,gas,automatic,sedan,fwd,2999
+c946,2006,ford,f450 4x4,excellent,diesel,automatic,truck,4wd,14500
+c947,2014,chevrolet,camaro lt coupe 2d,good,gas,other,coupe,rwd,23590
+c948,2016,jeep,wrangler unlimited sahara,good,gas,other,SUV,4wd,28990
+c949,2013,chevrolet,equinox lt,excellent,gas,automatic,other,fwd,18995
+c950,1955,chevrolet,bel air,excellent,gas,automatic,sedan,rwd,1234
+c951,2015,ford,escape se,excellent,gas,automatic,SUV,fwd,12495
+c952,2016,chevrolet,cruze limited 1lt,good,gas,other,sedan,fwd,15590
+c953,2013,ford,super duty f-250 srw,excellent,diesel,automatic,truck,4wd,42900
+c954,2004,cadillac,cts,good,gas,automatic,sedan,rwd,4500
+c955,2007,bmw,5 series,excellent,gas,automatic,sedan,rwd,10985
+c956,2019,fiat,500 pop hatchback 2d,good,gas,other,hatchback,fwd,17990
+c957,2008,infiniti,g37 coupe,good,gas,automatic,coupe,rwd,11988
+c958,2013,volkswagen,passat,excellent,diesel,automatic,sedan,fwd,12947
+c959,2011,honda,accord,good,gas,automatic,sedan,fwd,8000
+c961,2010,dodge,grand caravan sxt,good,gas,automatic,mini-van,fwd,7995
+c962,1995,ford,explorer,excellent,gas,automatic,SUV,4wd,3499
+c963,2018,chevrolet,cruze ls sedan 4d,good,other,other,sedan,fwd,15590
+c964,2015,chevrolet,silverado 2500hd,like new,diesel,automatic,pickup,4wd,44900
+c965,2018,jeep,wrangler,like new,gas,automatic,SUV,4wd,37999
+c966,2013,ford,escape,good,gas,automatic,wagon,fwd,9995
+c967,2019,honda,passport elite,like new,gas,automatic,SUV,4wd,39500
+c968,2015,nissan,altima ￼,new,gas,automatic,sedan,fwd,11995
+c970,2017,kia,forte,excellent,gas,automatic,sedan,fwd,12450
+c971,2017,jaguar,xf 20d premium sedan 4d,good,other,automatic,sedan,rwd,25590
+c972,2012,toyota,camry le,like new,gas,automatic,sedan,fwd,10999
+c973,2017,chrysler,pacifica touring-l plus,good,other,other,van,fwd,30990
+c974,2007,dodge,nitro,excellent,gas,automatic,SUV,4wd,3500
+c975,2014,ford,fiesta st,excellent,gas,manual,hatchback,fwd,12000
+c976,2006,toyota,avalon,good,gas,automatic,sedan,fwd,3800
+c977,2012,bmw,528i,excellent,gas,automatic,sedan,4wd,10000
+c978,2006,kia,sedona,fair,gas,automatic,mini-van,fwd,800
+c979,2007,chevrolet,silverado 1500 z71,good,gas,automatic,mini-van,4wd,8900
+c980,1970,buick,gs 455 4 speed,good,gas,manual,coupe,rwd,24500
+c981,2017,ford,transit 150 cargo van,like new,gas,automatic,van,rwd,22900
+c982,2013,nissan,pathfinder sl,good,gas,other,SUV,fwd,11000
+c983,2017,honda,fit,excellent,gas,automatic,hatchback,fwd,14995
+c984,2011,mazda,cx-7,excellent,gas,automatic,SUV,fwd,5299
+c985,2018,toyota,corolla le sedan 4d,good,gas,other,sedan,fwd,17990
+c986,1997,ford,f-150,excellent,gas,automatic,pickup,rwd,4450
+c987,2000,ford,f250 super duty xlt,good,gas,automatic,truck,4wd,11995
+c988,2005,chrysler,pt cruiser,like new,gas,automatic,hatchback,fwd,3995
+c989,2015,honda,cr-v,excellent,gas,automatic,SUV,4wd,17200
+c990,2000,mercedes-benz,benz clk 320,like new,gas,automatic,other,fwd,5000
+c991,2019,buick,encore preferred sport,good,gas,other,SUV,fwd,20990
+c992,2014,chevrolet,silverado 1500,excellent,gas,automatic,truck,4wd,26899
+c993,2017,lincoln,navigator reserve sport,good,gas,automatic,SUV,4wd,32990
+c994,2015,lincoln,mkz hybrid,excellent,hybrid,automatic,sedan,fwd,11900
+c995,2017,toyota,prius,like new,gas,automatic,wagon,fwd,11800
+c996,2013,chevrolet,impala ppv,like new,gas,automatic,sedan,fwd,8997
+c997,2018,acura,ilx premium pkg sedan 4d,good,gas,other,sedan,fwd,21590
+c998,2008,pontiac,g8,excellent,gas,automatic,sedan,rwd,10000
+c999,2016,infiniti,q70,like new,gas,automatic,SUV,rwd,15495

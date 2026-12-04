@@ -12,6 +12,7 @@ Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com co
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
+| [Valor em contexto](projects/car-estimator) | Estudar estimativa de preço e limites de regressão | Base licenciada, treino/avaliação por grupo, ridge, MAE e interface em USD |
 | [Entre documentos](projects/semantic-search) | Comparar recuperação lexical e semântica latente | TF-IDF, LSA, importação local, trechos/fontes e reconstrução |
 | [Entre linhas](projects/review-classifier) | Estudar classificação de avaliações e seus erros | Naive Bayes, corpus sintético, lote, avaliação separada e métricas |
 | [Oficina — Checkout de teste](projects/checkout) | Associar pedido a confirmação assinada sem duplicar eventos | Quatro testes locais; integração remota pendente de credenciais de teste |

@@ -1,0 +1,26 @@
+{
+  "source_url": "https://zenodo.org/api/records/15006920/files/cars-1k.json/content",
+  "source_md5": "73eb7d97d047be14a49aa4c29b03dadd",
+  "source_sha256": "bf7eb09be4ff30a96104bf44351aea27c3e95b5460f1a6b2e0fcaf2b8d0ba90b",
+  "raw_rows": 1000,
+  "selected_rows": 976,
+  "rejected_or_duplicate": 24,
+  "selected_fields": [
+    "id",
+    "year",
+    "manufacturer",
+    "model",
+    "condition",
+    "fuel",
+    "transmission",
+    "type",
+    "drive",
+    "price"
+  ],
+  "license": "CC BY 4.0",
+  "doi": "10.5281/zenodo.15006920",
+  "creator": "Guillermo Jimenez-Diaz",
+  "publication": "2025-03-11",
+  "currency": "USD",
+  "scope": "Amostra curada de anúncios usados nos EUA. Preços anunciados, sem datas individuais ou quilometragem nesta seleção."
+}
