@@ -53,6 +53,9 @@ jobs:
         run: |
           python -m pip install -r requirements.txt
           python -m unittest -v
+      - name: Review classifier split and inference
+        working-directory: projects/review-classifier
+        run: python -m unittest -v
       - name: Financial integrity
         working-directory: projects/ledger
         run: python -m pytest -q

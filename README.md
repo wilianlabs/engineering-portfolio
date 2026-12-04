@@ -12,6 +12,7 @@ Ampliação em andamento: Entre Folhas 2.0.0 inclui **agenda por horário com co
 
 | Projeto | Problema resolvido | Evidência para explorar |
 |---|---|---|
+| [Entre linhas](projects/review-classifier) | Estudar classificação de avaliações e seus erros | Naive Bayes, corpus sintético, lote, avaliação separada e métricas |
 | [Oficina — Checkout de teste](projects/checkout) | Associar pedido a confirmação assinada sem duplicar eventos | Quatro testes locais; integração remota pendente de credenciais de teste |
 | [Notas em ordem](projects/invoice-importer) | Consolidar anexos XML sem duplicar notas | E-mails sintéticos, SQLite, conflitos, CSV e auditoria HTML |
 | [Tempo em contexto](projects/public-dashboard) | Explorar previsão com unidades e origem claras | API Open-Meteo, filtros, SVG, tabela e amostra explícita |

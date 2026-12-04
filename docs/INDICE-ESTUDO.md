@@ -13,5 +13,6 @@ Os relatórios descrevem o código da versão indicada em cada documento. Estude
 | 6 | 11 — IBGE | Metadados, séries, chaves municipais e período de referência | [Municípios em contexto](../projects/ibge-dashboard/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 7 | 13 — notas para planilha | MIME, XML, persistência, idempotência e auditoria | [Notas em ordem](../projects/invoice-importer/docs/RELATORIO-TECNICO-DIDATICO.md) |
 | 8 | 03 — checkout de teste | Sessões hospedadas, assinatura, estado e idempotência; validação remota pendente | [Oficina](../projects/checkout/docs/RELATORIO-TECNICO-DIDATICO.md) |
+| 9 | 14 — classificador | Atributos textuais, contagens, avaliação, erros e limites | [Entre linhas](../projects/review-classifier/docs/RELATORIO-TECNICO-DIDATICO.md) |
 
-Os itens 07–09, 12, 14 e 15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.
+Os itens 07–09, 12 e 15 continuam no plano de ampliação; nenhum relatório ou implementação é considerado entregue por estar apenas planejado. A preparação individual para entrevistas permanece fora deste repositório público.

@@ -1,0 +1,69 @@
+{
+  "n": 24,
+  "accuracy": 0.7916666666666666,
+  "macro_f1": 0.7936274509803921,
+  "baseline_majority_accuracy": 0.3333333333333333,
+  "confusion_actual_rows": {
+    "positivo": {
+      "positivo": 6,
+      "neutro": 0,
+      "negativo": 2
+    },
+    "neutro": {
+      "positivo": 0,
+      "neutro": 7,
+      "negativo": 1
+    },
+    "negativo": {
+      "positivo": 1,
+      "neutro": 1,
+      "negativo": 6
+    }
+  },
+  "per_class": {
+    "positivo": {
+      "precision": 0.8571428571428571,
+      "recall": 0.75,
+      "f1": 0.7999999999999999
+    },
+    "neutro": {
+      "precision": 0.875,
+      "recall": 0.875,
+      "f1": 0.875
+    },
+    "negativo": {
+      "precision": 0.6666666666666666,
+      "recall": 0.75,
+      "f1": 0.7058823529411765
+    }
+  },
+  "errors": [
+    {
+      "text": "Foi uma compra muito boa",
+      "expected": "positivo",
+      "predicted": "negativo"
+    },
+    {
+      "text": "Não foi ruim, gostei do resultado",
+      "expected": "positivo",
+      "predicted": "negativo"
+    },
+    {
+      "text": "Ainda estou conhecendo as funções",
+      "expected": "neutro",
+      "predicted": "negativo"
+    },
+    {
+      "text": "O pedido atrasou novamente",
+      "expected": "negativo",
+      "predicted": "neutro"
+    },
+    {
+      "text": "Excelente, agora vou esperar mais um mês pelo conserto",
+      "expected": "negativo",
+      "predicted": "positivo"
+    }
+  ],
+  "scope": "Avaliação sintética didática; não estima desempenho em clientes reais.",
+  "corpus_sha256": "7a1f6e504892bcfddff318ff93831227873749c892fd97cbbae37649ca46ba74"
+}
